@@ -1,13 +1,22 @@
-# Build / generated artifacts
-build/
-bin/
-lib/
-*.o
-*.a
-*.so
-*.elf
-*.hex
-*.bin
+# Build outputs (make build)
+output/
+
+# KiCad backups, locks and caches
+*-backups/
+*.kicad_prl
+*.lck
+\#auto_saved_files#
+_autosave-*
+fp-info-cache
+*.bak
+
+# FreeCAD backups
+*.FCBak
+*.FCStd1
+
+# Python
+__pycache__/
+*.pyc
 
 # IDE files
 .vscode/
