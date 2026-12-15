@@ -1,0 +1,109 @@
+(footprint "LED_SYS"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "78b9e3d8-9f85-4931-a583-19b1daf963f5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "LED_SYS"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "1f0b5c27-d4e0-4872-ab87-0e36ae550663")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6af51099-5748-4e2d-ba9b-2591ef11c946")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8faf8e6f-f4f6-4247-a898-0ac05eb889d9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1 -0.75)
+		(end 1 0.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "29ce0fc0-2e7e-48f1-8d3c-3a587a265e3f")
+	)
+	(fp_rect
+		(start -1.25 -1)
+		(end 1.25 1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4c983d16-f7ff-4eb8-a414-eb343cf22ed4")
+	)
+	(fp_rect
+		(start -1 -0.75)
+		(end 1 0.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6761df23-5bcd-450a-a805-c97199fa90c0")
+	)
+	(pad "1" smd rect
+		(at -0.6 0)
+		(size 0.7 0.675)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "737b965b-7ddc-4f93-bb81-1b69bec11051")
+	)
+	(pad "2" smd rect
+		(at 0.6 0)
+		(size 0.7 0.675)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c1b086ab-bfc0-439a-9fba-925e43997f4f")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Arches.3dshapes/LED_SYS.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

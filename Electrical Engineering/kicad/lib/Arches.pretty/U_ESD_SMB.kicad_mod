@@ -1,0 +1,116 @@
+(footprint "U_ESD_SMB"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "75423c6c-016d-42d0-8ac4-51e8d993c3c9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "U_ESD_SMB"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c8ed6bbc-c2ce-4f52-8aa1-27a6754ef2a2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "730915b6-b35a-4cfc-ac5e-2be9bc79cdf8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e550b6d-9960-4bbd-8913-fb2b6b3a75c0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.725 -2.5)
+		(end 1.725 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "427cd220-a8a7-4893-835f-d1f41c1531e1")
+	)
+	(fp_rect
+		(start -1.975 -2.75)
+		(end 1.975 2.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6e4fca63-8ac6-4c03-b71c-78c922dd6f76")
+	)
+	(fp_rect
+		(start -1.725 -2.5)
+		(end 1.725 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c76f3f64-58ff-403c-b3fd-33b563e89473")
+	)
+	(pad "1" smd rect
+		(at -1.104 -1.333333)
+		(size 0.67375 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "238c8384-7aea-4d31-92bd-da30476f54a2")
+	)
+	(pad "4" smd rect
+		(at 1.104 -1.333333)
+		(size 0.67375 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "13b76d23-93bb-4bcd-93f6-c58b89b66a39")
+	)
+	(pad "5" smd rect
+		(at 1.104 0)
+		(size 0.67375 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "65968f1b-6c97-4b5b-b679-e1fcd342725b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Arches.3dshapes/U_ESD_SMB.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

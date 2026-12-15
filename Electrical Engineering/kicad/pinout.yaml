@@ -1,0 +1,4294 @@
+product: Arches
+revision: rev-A
+generated: '2026-12-10'
+connectors:
+  J_PWR:
+    ref: J1
+    description: Main power 9-36 V DC Mini-Fit Jr 2x3 R/A, mate 0039012060
+    mpn: 0039301060
+    footprint: Arches:J_PWR
+    pins:
+    - pin: '1'
+      net: VIN_RAW
+      mpn: 0039301060
+      footprint: Arches:J_PWR
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: VIN_RAW
+      mpn: 0039301060
+      footprint: Arches:J_PWR
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: IGN_SENSE
+      mpn: 0039301060
+      footprint: Arches:J_PWR
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: 0039301060
+      footprint: Arches:J_PWR
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: 0039301060
+      footprint: Arches:J_PWR
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: FE
+      mpn: 0039301060
+      footprint: Arches:J_PWR
+      variant: ALL
+      dnp: false
+  J_ESTOP:
+    ref: J18
+    description: E-stop / safety connector Micro-Fit 2x4 R/A
+    mpn: 0430450812
+    footprint: Arches:J_ESTOP
+    pins:
+    - pin: '1'
+      net: ESTOP_A1
+      mpn: 0430450812
+      footprint: Arches:J_ESTOP
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: ESTOP_A2
+      mpn: 0430450812
+      footprint: Arches:J_ESTOP
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ESTOP_B1
+      mpn: 0430450812
+      footprint: Arches:J_ESTOP
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ESTOP_B2
+      mpn: 0430450812
+      footprint: Arches:J_ESTOP
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: SAFE_OUT1
+      mpn: 0430450812
+      footprint: Arches:J_ESTOP
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: SAFE_OUT2
+      mpn: 0430450812
+      footprint: Arches:J_ESTOP
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: ESTOP_RESET_IN
+      mpn: 0430450812
+      footprint: Arches:J_ESTOP
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: 0430450812
+      footprint: Arches:J_ESTOP
+      variant: ALL
+      dnp: false
+  J_IO:
+    ref: J19
+    description: Load outputs + bumper inputs Micro-Fit 2x6 R/A
+    mpn: '0430451212'
+    footprint: Arches:J_IO
+    pins:
+    - pin: '1'
+      net: OUT1
+      mpn: '0430451212'
+      footprint: Arches:J_IO
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: OUT2
+      mpn: '0430451212'
+      footprint: Arches:J_IO
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: OUT3
+      mpn: '0430451212'
+      footprint: Arches:J_IO
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: OUT4
+      mpn: '0430451212'
+      footprint: Arches:J_IO
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: OUT_VIN
+      mpn: '0430451212'
+      footprint: Arches:J_IO
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: DI1_IN
+      mpn: '0430451212'
+      footprint: Arches:J_IO
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: DI2_IN
+      mpn: '0430451212'
+      footprint: Arches:J_IO
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: DI3_IN
+      mpn: '0430451212'
+      footprint: Arches:J_IO
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: DI4_IN
+      mpn: '0430451212'
+      footprint: Arches:J_IO
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: DI_COM
+      mpn: '0430451212'
+      footprint: Arches:J_IO
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: '0430451212'
+      footprint: Arches:J_IO
+      variant: ALL
+      dnp: false
+  J_CAN1:
+    ref: J26
+    description: Isolated CAN 2.0B channel 1 Micro-Fit 2x2
+    mpn: '0430450412'
+    footprint: Arches:J_CAN1
+    pins:
+    - pin: '1'
+      net: CAN1_H
+      mpn: '0430450412'
+      footprint: Arches:J_CAN1
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CAN1_L
+      mpn: '0430450412'
+      footprint: Arches:J_CAN1
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: FE
+      mpn: '0430450412'
+      footprint: Arches:J_CAN1
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND_ISO1
+      mpn: '0430450412'
+      footprint: Arches:J_CAN1
+      variant: ALL
+      dnp: false
+  J_CAN2:
+    ref: J27
+    description: Isolated CAN 2.0B channel 2 Micro-Fit 2x2
+    mpn: '0430450412'
+    footprint: Arches:J_CAN2
+    pins:
+    - pin: '1'
+      net: CAN2_H
+      mpn: '0430450412'
+      footprint: Arches:J_CAN2
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CAN2_L
+      mpn: '0430450412'
+      footprint: Arches:J_CAN2
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: FE
+      mpn: '0430450412'
+      footprint: Arches:J_CAN2
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND_ISO2
+      mpn: '0430450412'
+      footprint: Arches:J_CAN2
+      variant: ALL
+      dnp: false
+  J_SER1:
+    ref: J28
+    description: Isolated RS-485 (half duplex) / RS-232 JST-GH/Micro-Fit 2x3
+    mpn: '0430450612'
+    footprint: Arches:J_SER1
+    pins:
+    - pin: '1'
+      net: SER1_P1
+      mpn: '0430450612'
+      footprint: Arches:J_SER1
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SER1_P2
+      mpn: '0430450612'
+      footprint: Arches:J_SER1
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SER1_P3
+      mpn: '0430450612'
+      footprint: Arches:J_SER1
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SER1_P4
+      mpn: '0430450612'
+      footprint: Arches:J_SER1
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: FE
+      mpn: '0430450612'
+      footprint: Arches:J_SER1
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND_ISO3
+      mpn: '0430450612'
+      footprint: Arches:J_SER1
+      variant: ALL
+      dnp: false
+  J_SER2:
+    ref: J29
+    description: RS-232 Orin UART0 Pixhawk TELEM JST-GH 6
+    mpn: SM06B-GHS-TB(LF)(SN)
+    footprint: Arches:J_SER2
+    pins:
+    - pin: '1'
+      net: +5V_SER2
+      mpn: SM06B-GHS-TB(LF)(SN)
+      footprint: Arches:J_SER2
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SER2_DOUT
+      mpn: SM06B-GHS-TB(LF)(SN)
+      footprint: Arches:J_SER2
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SER2_RIN
+      mpn: SM06B-GHS-TB(LF)(SN)
+      footprint: Arches:J_SER2
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SER2_CTS
+      mpn: SM06B-GHS-TB(LF)(SN)
+      footprint: Arches:J_SER2
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: SER2_RTS
+      mpn: SM06B-GHS-TB(LF)(SN)
+      footprint: Arches:J_SER2
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: SM06B-GHS-TB(LF)(SN)
+      footprint: Arches:J_SER2
+      variant: ALL
+      dnp: false
+  J_PWM:
+    ref: J20
+    description: 8 PWM outputs TIM1/TIM8 JST-GH 10
+    mpn: SM10B-GHS-TB(LF)(SN)
+    footprint: Arches:J_PWM
+    pins:
+    - pin: '1'
+      net: PWM1_OUT
+      mpn: SM10B-GHS-TB(LF)(SN)
+      footprint: Arches:J_PWM
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: PWM2_OUT
+      mpn: SM10B-GHS-TB(LF)(SN)
+      footprint: Arches:J_PWM
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: PWM3_OUT
+      mpn: SM10B-GHS-TB(LF)(SN)
+      footprint: Arches:J_PWM
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: PWM4_OUT
+      mpn: SM10B-GHS-TB(LF)(SN)
+      footprint: Arches:J_PWM
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: PWM5_OUT
+      mpn: SM10B-GHS-TB(LF)(SN)
+      footprint: Arches:J_PWM
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: PWM6_OUT
+      mpn: SM10B-GHS-TB(LF)(SN)
+      footprint: Arches:J_PWM
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: PWM7_OUT
+      mpn: SM10B-GHS-TB(LF)(SN)
+      footprint: Arches:J_PWM
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: PWM8_OUT
+      mpn: SM10B-GHS-TB(LF)(SN)
+      footprint: Arches:J_PWM
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: SERVO_RAIL_SENSE
+      mpn: SM10B-GHS-TB(LF)(SN)
+      footprint: Arches:J_PWM
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: SM10B-GHS-TB(LF)(SN)
+      footprint: Arches:J_PWM
+      variant: ALL
+      dnp: false
+  J_ENC1:
+    ref: J21
+    description: Differential encoder 1 JST-GH 8
+    mpn: SM08B-GHS-TB(LF)(SN)
+    footprint: Arches:J_ENC1
+    pins:
+    - pin: '1'
+      net: +5V_ENC
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC1
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: ENC1_A_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC1
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ENC1_A_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC1
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ENC1_B_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC1
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: ENC1_B_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC1
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: ENC1_Z_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC1
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: ENC1_Z_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC1
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC1
+      variant: ALL
+      dnp: false
+  J_ENC2:
+    ref: J22
+    description: Differential encoder 2 JST-GH 8
+    mpn: SM08B-GHS-TB(LF)(SN)
+    footprint: Arches:J_ENC2
+    pins:
+    - pin: '2'
+      net: ENC2_A_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC2
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ENC2_A_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC2
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ENC2_B_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC2
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: ENC2_B_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC2
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: ENC2_Z_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC2
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: ENC2_Z_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC2
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC2
+      variant: ALL
+      dnp: false
+  J_ENC3:
+    ref: J23
+    description: Differential encoder 3 JST-GH 8
+    mpn: SM08B-GHS-TB(LF)(SN)
+    footprint: Arches:J_ENC3
+    pins:
+    - pin: '2'
+      net: ENC3_A_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC3
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ENC3_A_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC3
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ENC3_B_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC3
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: ENC3_B_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC3
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: ENC3_Z_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC3
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: ENC3_Z_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC3
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC3
+      variant: ALL
+      dnp: false
+  J_ENC4:
+    ref: J24
+    description: Differential encoder 4 JST-GH 8
+    mpn: SM08B-GHS-TB(LF)(SN)
+    footprint: Arches:J_ENC4
+    pins:
+    - pin: '2'
+      net: ENC4_A_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC4
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ENC4_A_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC4
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ENC4_B_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC4
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: ENC4_B_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC4
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: ENC4_Z_P
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC4
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: ENC4_Z_N
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC4
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: SM08B-GHS-TB(LF)(SN)
+      footprint: Arches:J_ENC4
+      variant: ALL
+      dnp: false
+  J_SVC:
+    ref: J10
+    description: Service USB-C 2.0, cable-powered FT4232H
+    mpn: USB4105-GF-A
+    footprint: Arches:J_SVC
+    pins:
+    - pin: '1'
+      net: SVC_VBUS
+      mpn: USB4105-GF-A
+      footprint: Arches:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: USB4105-GF-A
+      footprint: Arches:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SVC_CC1
+      mpn: USB4105-GF-A
+      footprint: Arches:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SVC_CC2
+      mpn: USB4105-GF-A
+      footprint: Arches:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: SVC_DP
+      mpn: USB4105-GF-A
+      footprint: Arches:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: SVC_DM
+      mpn: USB4105-GF-A
+      footprint: Arches:J_SVC
+      variant: ALL
+      dnp: false
+  J_DP:
+    ref: J35
+    description: DisplayPort 1.4a/1.2 connector, DP only (no passive DP++)
+    mpn: DP1RD20JQ1R400
+    footprint: Arches:J_DP
+    pins:
+    - pin: '1'
+      net: DP_L0_P
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: DP_L0_N
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: DP_L1_P
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: DP_L1_N
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: DP_L2_P
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: DP_L2_N
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: DP_L3_P
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: GND
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: DP_L3_N
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: DP_AUX_P
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: DP_AUX_N
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: +3V3_DP
+      mpn: DP1RD20JQ1R400
+      footprint: Arches:J_DP
+      variant: ALL
+      dnp: false
+  J_USB3:
+    ref: J9
+    description: 2x stacked USB-A 3.2, top direct 10 Gbps, bottom hub 5 Gbps
+    mpn: GSB4211311WEU
+    footprint: Arches:J_USB3
+    pins:
+    - pin: '5'
+      net: USB_A1_SSTX_P
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: USB_A1_SSTX_N
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: HUB_P1_DP
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: HUB_P1_DM
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: HUB_P1_RXP
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: HUB_P1_RXN
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: HUB_P1_TXP_C
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: HUB_P1_TXN_C
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: +5V_USB_A1
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: +5V_USB_A2
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: FE
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: GSB4211311WEU
+      footprint: Arches:J_USB3
+      variant: ALL
+      dnp: false
+  J_ETH0:
+    ref: J8
+    description: 1000BASE-T RJ45 magjack with LEDs
+    mpn: 7499111121A
+    footprint: Arches:J_ETH0
+    pins:
+    - pin: '3'
+      net: GBE_MDI1_P
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GBE_MDI1_N
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GBE_MDI3_P
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GBE_MDI3_N
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GBE_LED_ACT
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: GND
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: GND
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: GND
+      mpn: 7499111121A
+      footprint: Arches:J_ETH0
+      variant: ALL
+      dnp: false
+  J_ETH1:
+    ref: J7
+    description: M12 X-coded 8-pin female PCB R/A, 2.5GbE LiDAR port
+    mpn: '1436725'
+    footprint: Arches:J_ETH1
+    pins:
+    - pin: '1'
+      net: M12_P1
+      mpn: '1436725'
+      footprint: Arches:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: M12_P2
+      mpn: '1436725'
+      footprint: Arches:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: M12_P3
+      mpn: '1436725'
+      footprint: Arches:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: M12_P4
+      mpn: '1436725'
+      footprint: Arches:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: M12_P5
+      mpn: '1436725'
+      footprint: Arches:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: M12_P6
+      mpn: '1436725'
+      footprint: Arches:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: M12_P7
+      mpn: '1436725'
+      footprint: Arches:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: M12_P8
+      mpn: '1436725'
+      footprint: Arches:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: FE
+      mpn: '1436725'
+      footprint: Arches:J_ETH1
+      variant: ALL
+      dnp: false
+  J_CAN0:
+    ref: J25
+    description: CAN FD DroneCAN/Pixhawk JST-GH 4
+    mpn: SM04B-GHS-TB(LF)(SN)
+    footprint: Arches:J_CAN0
+    pins:
+    - pin: '1'
+      net: +5V_CAN0
+      mpn: SM04B-GHS-TB(LF)(SN)
+      footprint: Arches:J_CAN0
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CAN0_H
+      mpn: SM04B-GHS-TB(LF)(SN)
+      footprint: Arches:J_CAN0
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: CAN0_L
+      mpn: SM04B-GHS-TB(LF)(SN)
+      footprint: Arches:J_CAN0
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: SM04B-GHS-TB(LF)(SN)
+      footprint: Arches:J_CAN0
+      variant: ALL
+      dnp: false
+  J_SMB:
+    ref: J30
+    description: Battery SMBus JST-GH 5
+    mpn: SM05B-GHS-TB(LF)(SN)
+    footprint: Arches:J_SMB
+    pins:
+    - pin: '1'
+      net: P3SMB_F
+      mpn: SM05B-GHS-TB(LF)(SN)
+      footprint: Arches:J_SMB
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SMB_CLK
+      mpn: SM05B-GHS-TB(LF)(SN)
+      footprint: Arches:J_SMB
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SMB_DAT
+      mpn: SM05B-GHS-TB(LF)(SN)
+      footprint: Arches:J_SMB
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SMB_ALERT_N
+      mpn: SM05B-GHS-TB(LF)(SN)
+      footprint: Arches:J_SMB
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: SM05B-GHS-TB(LF)(SN)
+      footprint: Arches:J_SMB
+      variant: ALL
+      dnp: false
+  J_GMSL1:
+    ref: J14
+    description: GMSL2 camera 1 + PoC 12 V FAKRA Z (FULL)
+    mpn: 59S2AX-400A5-Z
+    footprint: Arches:J_GMSL1
+    pins:
+    - pin: '1'
+      net: GMSL0_IN
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL1
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: POC_CAM1
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL1
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: FE
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL1
+      variant: FULL
+      dnp: false
+  J_GMSL2:
+    ref: J15
+    description: GMSL2 camera 2 + PoC 12 V FAKRA Z (FULL)
+    mpn: 59S2AX-400A5-Z
+    footprint: Arches:J_GMSL2
+    pins:
+    - pin: '1'
+      net: GMSL1_IN
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL2
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: POC_CAM2
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL2
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: FE
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL2
+      variant: FULL
+      dnp: false
+  J_GMSL3:
+    ref: J16
+    description: GMSL2 camera 3 + PoC 12 V FAKRA Z (FULL)
+    mpn: 59S2AX-400A5-Z
+    footprint: Arches:J_GMSL3
+    pins:
+    - pin: '1'
+      net: GMSL2_IN
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL3
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: POC_CAM3
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL3
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: FE
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL3
+      variant: FULL
+      dnp: false
+  J_GMSL4:
+    ref: J17
+    description: GMSL2 camera 4 + PoC 12 V FAKRA Z (FULL)
+    mpn: 59S2AX-400A5-Z
+    footprint: Arches:J_GMSL4
+    pins:
+    - pin: '1'
+      net: GMSL3_IN
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL4
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: POC_CAM4
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL4
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: FE
+      mpn: 59S2AX-400A5-Z
+      footprint: Arches:J_GMSL4
+      variant: FULL
+      dnp: false
+  SW_RST:
+    ref: SW3
+    description: Reset pushbutton side-actuated
+    mpn: B3F-3152
+    footprint: Arches:SW_RST
+    pins:
+    - pin: '1'
+      net: SW_RST_N
+      mpn: B3F-3152
+      footprint: Arches:SW_RST
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: B3F-3152
+      footprint: Arches:SW_RST
+      variant: ALL
+      dnp: false
+  SW_PWR:
+    ref: SW4
+    description: Power pushbutton side-actuated
+    mpn: B3F-3152
+    footprint: Arches:SW_PWR
+    pins:
+    - pin: '2'
+      net: GND
+      mpn: B3F-3152
+      footprint: Arches:SW_PWR
+      variant: ALL
+      dnp: false
+  J_SOM:
+    ref: J2
+    description: 260-pin SO-DIMM socket for Jetson Orin NX/Nano P3767
+    mpn: 2309413-1
+    footprint: Arches:J_SOM
+    pins:
+    - pin: '1'
+      net: PCIE0_RX0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: PCIE0_RX0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: PCIE0_TX0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: PCIE0_TX0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: PCIE0_RX1_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: PCIE0_RX1_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: PCIE0_TX1_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: PCIE0_TX1_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: PCIE0_RX2_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: PCIE0_RX2_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: PCIE0_TX2_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: PCIE0_TX2_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: PCIE0_RX3_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: PCIE0_RX3_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: PCIE0_TX3_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: PCIE0_TX3_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: PCIE1_RX0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: PCIE1_RX0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: PCIE1_TX0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: PCIE1_TX0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: PCIE2_RX0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: PCIE2_RX0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '23'
+      net: PCIE2_TX0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '24'
+      net: PCIE2_TX0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '25'
+      net: TP_PCIE_ALT1
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '26'
+      net: TP_PCIE_ALT2
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '27'
+      net: TP_PCIE_ALT3
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '28'
+      net: TP_PCIE_ALT4
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '29'
+      net: TP_PCIE_ALT5
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '30'
+      net: TP_PCIE_ALT6
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '31'
+      net: TP_PCIE_ALT7
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '32'
+      net: TP_PCIE_ALT8
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '33'
+      net: USBSS0_RX_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '34'
+      net: USBSS0_RX_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '35'
+      net: USBSS0_TX_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '36'
+      net: USBSS0_TX_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '37'
+      net: USB1_D_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '38'
+      net: USB1_D_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '39'
+      net: USBSS1_RX_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '40'
+      net: USBSS1_RX_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '41'
+      net: USBSS1_TX_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '42'
+      net: USBSS1_TX_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '43'
+      net: USB2_D_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '44'
+      net: USB2_D_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '45'
+      net: TP_USBSS2_RX_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '46'
+      net: TP_USBSS2_RX_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '47'
+      net: TP_USBSS2_TX_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '48'
+      net: TP_USBSS2_TX_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '51'
+      net: GBE_MDI0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '52'
+      net: GBE_MDI0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '53'
+      net: GBE_MDI1_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '54'
+      net: GBE_MDI1_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '55'
+      net: GBE_MDI2_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '56'
+      net: GBE_MDI2_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '57'
+      net: GBE_MDI3_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '58'
+      net: GBE_MDI3_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '59'
+      net: GBE_LED_LINK
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '60'
+      net: GBE_LED_ACT
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '61'
+      net: DP1_TXD0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '62'
+      net: DP1_TXD0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '63'
+      net: DP1_TXD1_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '64'
+      net: DP1_TXD1_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '65'
+      net: DP1_TXD2_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '66'
+      net: DP1_TXD2_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '67'
+      net: DP1_TXD3_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '68'
+      net: DP1_TXD3_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '69'
+      net: DP1_AUX_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '70'
+      net: DP1_AUX_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '71'
+      net: DP1_HPD
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '72'
+      net: TP_HDMI_CEC
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '73'
+      net: CSI0_D0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '74'
+      net: CSI0_D0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '75'
+      net: CSI0_D1_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '76'
+      net: CSI0_D1_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '77'
+      net: CSI0_CLK_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '78'
+      net: CSI0_CLK_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '79'
+      net: CSI1_D0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '80'
+      net: CSI1_D0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '81'
+      net: CSI1_D1_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '82'
+      net: CSI1_D1_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '83'
+      net: CSI1_CLK_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '84'
+      net: CSI1_CLK_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '85'
+      net: CSI2_D0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '86'
+      net: CSI2_D0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '89'
+      net: CSI2_CLK_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '91'
+      net: CSI3_D0_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '92'
+      net: CSI3_D0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '93'
+      net: CSI3_D1_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '95'
+      net: CSI3_CLK_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '97'
+      net: CAM0_PWDN
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '98'
+      net: CAM1_PWDN
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '101'
+      net: CAM_I2C_SCL
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '102'
+      net: CAM_I2C_SDA
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '103'
+      net: CAN_RX
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '104'
+      net: CAN_TX
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '105'
+      net: UART0_TXD
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '106'
+      net: UART0_RXD
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '107'
+      net: UART0_RTS_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '108'
+      net: UART0_CTS_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '109'
+      net: UART1_TXD
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '110'
+      net: UART1_RXD
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '111'
+      net: UART1_RTS_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '112'
+      net: UART1_CTS_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '113'
+      net: UART2_TXD
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '114'
+      net: UART2_RXD
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '115'
+      net: SPI0_SCK
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '116'
+      net: SPI0_MOSI
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '117'
+      net: SPI0_MISO
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '118'
+      net: SPI0_CS0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '119'
+      net: TP_SPI0_CS1_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '120'
+      net: SPI1_SCK
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '121'
+      net: SPI1_MOSI
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '122'
+      net: SPI1_MISO
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '123'
+      net: SPI1_CS0_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '124'
+      net: SPI1_CS1_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '125'
+      net: I2C0_SCL
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '126'
+      net: I2C0_SDA
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '127'
+      net: I2C1_SCL
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '128'
+      net: I2C1_SDA
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '129'
+      net: TP_I2C2_SCL
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '130'
+      net: TP_I2C2_SDA
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '131'
+      net: I2S0_SCLK
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '132'
+      net: I2S0_FS
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '133'
+      net: I2S0_DIN
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '134'
+      net: I2S0_DOUT
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '135'
+      net: TP_I2S1_SCLK
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '136'
+      net: TP_I2S1_FS
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '137'
+      net: TP_I2S1_DIN
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '138'
+      net: TP_I2S1_DOUT
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '139'
+      net: TP_DMIC_CLK
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '140'
+      net: TP_DMIC_DAT
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '141'
+      net: GPIO00
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '142'
+      net: GNSS_PPS_1V8
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '143'
+      net: WWAN_W_DISABLE1_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '144'
+      net: WWAN_RESET_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '145'
+      net: WLAN_W_DISABLE_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '146'
+      net: BT_W_DISABLE_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '147'
+      net: GMSL_PWDN_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '148'
+      net: MCU_IRQ_1V8
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '149'
+      net: FAN_TACH_1V8
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '150'
+      net: GPIO09_LED_SYS
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '151'
+      net: GPIO10_LED_OS
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '152'
+      net: GPIO11_LED_HW
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '153'
+      net: GMSL_ERRB
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '154'
+      net: EXP_INT_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '155'
+      net: FAN_PWM_1V8
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '156'
+      net: CLK_32K_OUT
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '157'
+      net: FORCE_RECOVERY_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '158'
+      net: MODULE_ID
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '159'
+      net: SOM_MOD_SLEEP_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '160'
+      net: PMIC_BBAT
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '161'
+      net: SOM_POWER_EN
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '162'
+      net: SYS_RESET_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '163'
+      net: SOM_SLEEP_WAKE_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '164'
+      net: SHUTDOWN_REQ_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '165'
+      net: PCIE0_CLK_P
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '166'
+      net: PCIE0_CLK_N
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '178'
+      net: VDD_SOM
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '188'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '189'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '190'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '191'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '192'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '193'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '194'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '195'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '196'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '197'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '198'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '199'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '200'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '201'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+    - pin: '202'
+      net: GND
+      mpn: 2309413-1
+      footprint: Arches:J_SOM
+      variant: ALL
+      dnp: false
+  J_M2M:
+    ref: J3
+    description: M.2 M-key 2280 NVMe socket on PCIe0 x4
+    mpn: 2199230-4
+    footprint: Arches:J_M2M
+    pins:
+    - pin: '1'
+      net: +3V3_SYS
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: +3V3_SYS
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: PCIE_M2M_REFCLK_P
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: PCIE_M2M_REFCLK_N
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: PCIE0_CLKREQ_N
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: PCIE0_RST_N
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: PCIE0_TX0_C
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: PCIE0_TX0_CN
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: PCIE0_RX0_N
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: PCIE0_TX1_C
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: PCIE0_TX1_CN
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: PCIE0_TX2_C
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: PCIE0_TX2_CN
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: PCIE0_TX3_C
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: PCIE0_TX3_CN
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '25'
+      net: PCIE_WAKE_N
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '26'
+      net: GND
+      mpn: 2199230-4
+      footprint: Arches:J_M2M
+      variant: ALL
+      dnp: false
+  J_M2E:
+    ref: J4
+    description: M.2 E-key 2230 Wi-Fi 6/BT socket on PCIe1 x1
+    mpn: 2199230-6
+    footprint: Arches:J_M2E
+    pins:
+    - pin: '1'
+      net: +3V3_SYS
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: PCIE1_REFCLK_P
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: PCIE1_REFCLK_N
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: PCIE1_CLKREQ_N
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: PCIE1_RST_N
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: PCIE1_TX_C
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: PCIE1_TX_CN
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: PCIE1_RX0_P
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: HUB_P3_DP
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: HUB_P3_DM
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: PCIE_WAKE_N
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: WLAN_W_DISABLE_3V3
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: BT_W_DISABLE_3V3
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: WIFI_RESET_N
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: 2199230-6
+      footprint: Arches:J_M2E
+      variant: ALL
+      dnp: false
+  J_M2B:
+    ref: J5
+    description: M.2 B-key 3052 WWAN 5G socket, USB3 + USB2 + SIM
+    mpn: 2199230-3
+    footprint: Arches:J_M2B
+    pins:
+    - pin: '1'
+      net: +3V7_WWAN
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: HUB_P2_DP
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: HUB_P2_DM
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: WWAN_SSRX_P
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: WWAN_SSRX_N
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: WWAN_SSTX_P
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: WWAN_SSTX_N
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: SIM_DET
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: SIM_IO
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: SIM_CLK
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: SIM_RST
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: SIM_VCC_SW
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: WWAN_RESET_3V3
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: WWAN_W_DISABLE1_3V3
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: PCIE_WAKE_N
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: 2199230-3
+      footprint: Arches:J_M2B
+      variant: ALL
+      dnp: false
+  J_SIM:
+    ref: J6
+    description: nano-SIM push-push holder
+    mpn: 104224-0820
+    footprint: Arches:J_SIM
+    pins:
+    - pin: '1'
+      net: SIM_VCC_SW
+      mpn: 104224-0820
+      footprint: Arches:J_SIM
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SIM_RST
+      mpn: 104224-0820
+      footprint: Arches:J_SIM
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SIM_IO
+      mpn: 104224-0820
+      footprint: Arches:J_SIM
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: 104224-0820
+      footprint: Arches:J_SIM
+      variant: ALL
+      dnp: false
+  J_REC:
+    ref: J11
+    description: Internal vertical USB-C directly on Orin USB0 recovery/flash
+    mpn: USB4125-GF-A
+    footprint: Arches:J_REC
+    pins:
+    - pin: '1'
+      net: REC_VBUS
+      mpn: USB4125-GF-A
+      footprint: Arches:J_REC
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: USB4125-GF-A
+      footprint: Arches:J_REC
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: REC_CC1
+      mpn: USB4125-GF-A
+      footprint: Arches:J_REC
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: REC_CC2
+      mpn: USB4125-GF-A
+      footprint: Arches:J_REC
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: USB0_D_P
+      mpn: USB4125-GF-A
+      footprint: Arches:J_REC
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: USB0_D_N
+      mpn: USB4125-GF-A
+      footprint: Arches:J_REC
+      variant: ALL
+      dnp: false
+  J_CAM0:
+    ref: J12
+    description: 22-pin FPC CSI2 = manifest cam0
+    mpn: FH12-22S-0.5SH(55)
+    footprint: Arches:J_CAM0
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CSI2_D0_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: CSI2_D0_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: CSI2_D1_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: CSI2_D1_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: CSI2_CLK_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: CSI2_CLK_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: TP_CAM0_MCLK
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: CAM0_PWDN
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: CAM_I2C_SDA_CAM0
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: CAM_I2C_SCL_CAM0
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: +3V3_SYS
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: +3V3_SYS
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM0
+      variant: ALL
+      dnp: false
+  J_CAM1:
+    ref: J13
+    description: 22-pin FPC CSI3 = manifest cam1
+    mpn: FH12-22S-0.5SH(55)
+    footprint: Arches:J_CAM1
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CSI3_D0_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: CSI3_D0_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: CSI3_D1_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: CSI3_D1_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: CSI3_CLK_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: CSI3_CLK_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: TP_CAM1_MCLK
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: CAM1_PWDN
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: CAM_I2C_SDA_CAM1
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: CAM_I2C_SCL_CAM1
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: +3V3_SYS
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: +3V3_SYS
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Arches:J_CAM1
+      variant: ALL
+      dnp: false
+  J_EXP:
+    ref: J33
+    description: 40-pin 2x20 service-only expansion header (internal, lid off)
+    mpn: TSW-120-07-G-D
+    footprint: Arches:J_EXP
+    pins:
+    - pin: '1'
+      net: +3V3_SYS
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: +5V_HDR
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: EXP_I2S_SCLK
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: +3V3_SYS
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: EXP_SPI_MOSI
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: EXP_SPI_MISO
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '23'
+      net: EXP_SPI_SCK
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '24'
+      net: EXP_SPI_CS0
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '25'
+      net: GND
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '26'
+      net: EXP_SPI_CS1
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '30'
+      net: GND
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '34'
+      net: GND
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '35'
+      net: EXP_I2S_FS
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '38'
+      net: EXP_I2S_DIN
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '39'
+      net: GND
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '40'
+      net: EXP_I2S_DOUT
+      mpn: TSW-120-07-G-D
+      footprint: Arches:J_EXP
+      variant: ALL
+      dnp: false
+  J_FAN:
+    ref: J34
+    description: 4-pin fan header wired to FAN_EXT
+    mpn: 47053-1000
+    footprint: Arches:J_FAN
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: 47053-1000
+      footprint: Arches:J_FAN
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: +5V_SYS
+      mpn: 47053-1000
+      footprint: Arches:J_FAN
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: FAN_TACH_5V
+      mpn: 47053-1000
+      footprint: Arches:J_FAN
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: FAN_PWM_5V
+      mpn: 47053-1000
+      footprint: Arches:J_FAN
+      variant: ALL
+      dnp: false
+  J_SWD:
+    ref: J31
+    description: STM32 10-pin 1.27 mm Cortex debug header (DNP on STD)
+    mpn: FTSH-105-01-L-DV-K
+    footprint: Arches:J_SWD
+    pins:
+    - pin: '2'
+      net: SWDIO
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Arches:J_SWD
+      variant: DNP
+      dnp: true
+    - pin: '3'
+      net: GND
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Arches:J_SWD
+      variant: DNP
+      dnp: true
+    - pin: '4'
+      net: SWCLK
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Arches:J_SWD
+      variant: DNP
+      dnp: true
+    - pin: '5'
+      net: GND
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Arches:J_SWD
+      variant: DNP
+      dnp: true
+    - pin: '6'
+      net: SWO_MCU
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Arches:J_SWD
+      variant: DNP
+      dnp: true
+    - pin: '9'
+      net: GND
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Arches:J_SWD
+      variant: DNP
+      dnp: true
+    - pin: '10'
+      net: NRST
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Arches:J_SWD
+      variant: DNP
+      dnp: true
+  J_TC:
+    ref: J32
+    description: STM32 Tag-Connect TC2030 production programming footprint
+    mpn: TC2030-CTX-NL
+    footprint: Arches:J_TC
+    pins:
+    - pin: '4'
+      net: SWCLK
+      mpn: TC2030-CTX-NL
+      footprint: Arches:J_TC
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: TC2030-CTX-NL
+      footprint: Arches:J_TC
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: SWO_MCU
+      mpn: TC2030-CTX-NL
+      footprint: Arches:J_TC
+      variant: ALL
+      dnp: false
+  J_DBG:
+    ref: J36
+    description: Orin debug UART2 3-pin JST-SH (DNP on STD)
+    mpn: SM03B-SRSS-TB
+    footprint: Arches:J_DBG
+    pins:
+    - pin: '1'
+      net: UART2_TX_3V3
+      mpn: SM03B-SRSS-TB
+      footprint: Arches:J_DBG
+      variant: DNP
+      dnp: true
+    - pin: '2'
+      net: UART2_RX_3V3
+      mpn: SM03B-SRSS-TB
+      footprint: Arches:J_DBG
+      variant: DNP
+      dnp: true
+    - pin: '3'
+      net: GND
+      mpn: SM03B-SRSS-TB
+      footprint: Arches:J_DBG
+      variant: DNP
+      dnp: true
+som_pins:
+- pin: 1
+  name: PCIE0_RX0_P
+  kind: in
+  net: PCIE0_RX0_P
+- pin: 2
+  name: PCIE0_RX0_N
+  kind: in
+  net: PCIE0_RX0_N
+- pin: 3
+  name: PCIE0_TX0_P
+  kind: out
+  net: PCIE0_TX0_P
+- pin: 4
+  name: PCIE0_TX0_N
+  kind: out
+  net: PCIE0_TX0_N
+- pin: 5
+  name: PCIE0_RX1_P
+  kind: in
+  net: PCIE0_RX1_P
+- pin: 6
+  name: PCIE0_RX1_N
+  kind: in
+  net: PCIE0_RX1_N
+- pin: 7
+  name: PCIE0_TX1_P
+  kind: out
+  net: PCIE0_TX1_P
+- pin: 8
+  name: PCIE0_TX1_N
+  kind: out
+  net: PCIE0_TX1_N
+- pin: 9
+  name: PCIE0_RX2_P
+  kind: in
+  net: PCIE0_RX2_P
+- pin: 10
+  name: PCIE0_RX2_N
+  kind: in
+  net: PCIE0_RX2_N
+- pin: 11
+  name: PCIE0_TX2_P
+  kind: out
+  net: PCIE0_TX2_P
+- pin: 12
+  name: PCIE0_TX2_N
+  kind: out
+  net: PCIE0_TX2_N
+- pin: 13
+  name: PCIE0_RX3_P
+  kind: in
+  net: PCIE0_RX3_P
+- pin: 14
+  name: PCIE0_RX3_N
+  kind: in
+  net: PCIE0_RX3_N
+- pin: 15
+  name: PCIE0_TX3_P
+  kind: out
+  net: PCIE0_TX3_P
+- pin: 16
+  name: PCIE0_TX3_N
+  kind: out
+  net: PCIE0_TX3_N
+- pin: 17
+  name: PCIE1_RX0_P
+  kind: in
+  net: PCIE1_RX0_P
+- pin: 18
+  name: PCIE1_RX0_N
+  kind: in
+  net: PCIE1_RX0_N
+- pin: 19
+  name: PCIE1_TX0_P
+  kind: out
+  net: PCIE1_TX0_P
+- pin: 20
+  name: PCIE1_TX0_N
+  kind: out
+  net: PCIE1_TX0_N
+- pin: 21
+  name: PCIE2_RX0_P
+  kind: in
+  net: PCIE2_RX0_P
+- pin: 22
+  name: PCIE2_RX0_N
+  kind: in
+  net: PCIE2_RX0_N
+- pin: 23
+  name: PCIE2_TX0_P
+  kind: out
+  net: PCIE2_TX0_P
+- pin: 24
+  name: PCIE2_TX0_N
+  kind: out
+  net: PCIE2_TX0_N
+- pin: 25
+  name: PCIE_ALT1_P
+  kind: out
+  net: TP_PCIE_ALT1
+- pin: 26
+  name: PCIE_ALT1_N
+  kind: out
+  net: TP_PCIE_ALT2
+- pin: 27
+  name: PCIE_ALT2_P
+  kind: out
+  net: TP_PCIE_ALT3
+- pin: 28
+  name: PCIE_ALT2_N
+  kind: out
+  net: TP_PCIE_ALT4
+- pin: 29
+  name: PCIE_ALT3_P
+  kind: out
+  net: TP_PCIE_ALT5
+- pin: 30
+  name: PCIE_ALT3_N
+  kind: out
+  net: TP_PCIE_ALT6
+- pin: 31
+  name: PCIE_ALT4_P
+  kind: out
+  net: TP_PCIE_ALT7
+- pin: 32
+  name: PCIE_ALT4_N
+  kind: out
+  net: TP_PCIE_ALT8
+- pin: 33
+  name: USBSS0_RX_P
+  kind: in
+  net: USBSS0_RX_P
+- pin: 34
+  name: USBSS0_RX_N
+  kind: in
+  net: USBSS0_RX_N
+- pin: 35
+  name: USBSS0_TX_P
+  kind: out
+  net: USBSS0_TX_P
+- pin: 36
+  name: USBSS0_TX_N
+  kind: out
+  net: USBSS0_TX_N
+- pin: 37
+  name: USB1_D_P
+  kind: io
+  net: USB1_D_P
+- pin: 38
+  name: USB1_D_N
+  kind: io
+  net: USB1_D_N
+- pin: 39
+  name: USBSS1_RX_P
+  kind: in
+  net: USBSS1_RX_P
+- pin: 40
+  name: USBSS1_RX_N
+  kind: in
+  net: USBSS1_RX_N
+- pin: 41
+  name: USBSS1_TX_P
+  kind: out
+  net: USBSS1_TX_P
+- pin: 42
+  name: USBSS1_TX_N
+  kind: out
+  net: USBSS1_TX_N
+- pin: 43
+  name: USB2_D_P
+  kind: io
+  net: USB2_D_P
+- pin: 44
+  name: USB2_D_N
+  kind: io
+  net: USB2_D_N
+- pin: 45
+  name: USBSS2_RX_P
+  kind: in
+  net: TP_USBSS2_RX_P
+- pin: 46
+  name: USBSS2_RX_N
+  kind: in
+  net: TP_USBSS2_RX_N
+- pin: 47
+  name: USBSS2_TX_P
+  kind: out
+  net: TP_USBSS2_TX_P
+- pin: 48
+  name: USBSS2_TX_N
+  kind: out
+  net: TP_USBSS2_TX_N
+- pin: 49
+  name: USB0_D_P
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 50
+  name: USB0_D_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 51
+  name: GBE_MDI0_P
+  kind: io
+  net: GBE_MDI0_P
+- pin: 52
+  name: GBE_MDI0_N
+  kind: io
+  net: GBE_MDI0_N
+- pin: 53
+  name: GBE_MDI1_P
+  kind: io
+  net: GBE_MDI1_P
+- pin: 54
+  name: GBE_MDI1_N
+  kind: io
+  net: GBE_MDI1_N
+- pin: 55
+  name: GBE_MDI2_P
+  kind: io
+  net: GBE_MDI2_P
+- pin: 56
+  name: GBE_MDI2_N
+  kind: io
+  net: GBE_MDI2_N
+- pin: 57
+  name: GBE_MDI3_P
+  kind: io
+  net: GBE_MDI3_P
+- pin: 58
+  name: GBE_MDI3_N
+  kind: io
+  net: GBE_MDI3_N
+- pin: 59
+  name: GBE_LED_LINK
+  kind: io
+  net: GBE_LED_LINK
+- pin: 60
+  name: GBE_LED_ACT
+  kind: io
+  net: GBE_LED_ACT
+- pin: 61
+  name: DP1_TXD0_P
+  kind: out
+  net: DP1_TXD0_P
+- pin: 62
+  name: DP1_TXD0_N
+  kind: out
+  net: DP1_TXD0_N
+- pin: 63
+  name: DP1_TXD1_P
+  kind: out
+  net: DP1_TXD1_P
+- pin: 64
+  name: DP1_TXD1_N
+  kind: out
+  net: DP1_TXD1_N
+- pin: 65
+  name: DP1_TXD2_P
+  kind: out
+  net: DP1_TXD2_P
+- pin: 66
+  name: DP1_TXD2_N
+  kind: out
+  net: DP1_TXD2_N
+- pin: 67
+  name: DP1_TXD3_P
+  kind: out
+  net: DP1_TXD3_P
+- pin: 68
+  name: DP1_TXD3_N
+  kind: out
+  net: DP1_TXD3_N
+- pin: 69
+  name: DP1_AUX_P
+  kind: io
+  net: DP1_AUX_P
+- pin: 70
+  name: DP1_AUX_N
+  kind: io
+  net: DP1_AUX_N
+- pin: 71
+  name: DP1_HPD
+  kind: in
+  net: DP1_HPD
+- pin: 72
+  name: HDMI_CEC
+  kind: io
+  net: TP_HDMI_CEC
+- pin: 73
+  name: CSI0_D0_P
+  kind: in
+  net: CSI0_D0_P
+- pin: 74
+  name: CSI0_D0_N
+  kind: in
+  net: CSI0_D0_N
+- pin: 75
+  name: CSI0_D1_P
+  kind: in
+  net: CSI0_D1_P
+- pin: 76
+  name: CSI0_D1_N
+  kind: in
+  net: CSI0_D1_N
+- pin: 77
+  name: CSI0_CLK_P
+  kind: in
+  net: CSI0_CLK_P
+- pin: 78
+  name: CSI0_CLK_N
+  kind: in
+  net: CSI0_CLK_N
+- pin: 79
+  name: CSI1_D0_P
+  kind: in
+  net: CSI1_D0_P
+- pin: 80
+  name: CSI1_D0_N
+  kind: in
+  net: CSI1_D0_N
+- pin: 81
+  name: CSI1_D1_P
+  kind: in
+  net: CSI1_D1_P
+- pin: 82
+  name: CSI1_D1_N
+  kind: in
+  net: CSI1_D1_N
+- pin: 83
+  name: CSI1_CLK_P
+  kind: in
+  net: CSI1_CLK_P
+- pin: 84
+  name: CSI1_CLK_N
+  kind: in
+  net: CSI1_CLK_N
+- pin: 85
+  name: CSI2_D0_P
+  kind: in
+  net: CSI2_D0_P
+- pin: 86
+  name: CSI2_D0_N
+  kind: in
+  net: CSI2_D0_N
+- pin: 87
+  name: CSI2_D1_P
+  kind: in
+  net: null
+  reason: NC on carrier rev-A
+- pin: 88
+  name: CSI2_D1_N
+  kind: in
+  net: null
+  reason: NC on carrier rev-A
+- pin: 89
+  name: CSI2_CLK_P
+  kind: in
+  net: CSI2_CLK_P
+- pin: 90
+  name: CSI2_CLK_N
+  kind: in
+  net: null
+  reason: NC on carrier rev-A
+- pin: 91
+  name: CSI3_D0_P
+  kind: in
+  net: CSI3_D0_P
+- pin: 92
+  name: CSI3_D0_N
+  kind: in
+  net: CSI3_D0_N
+- pin: 93
+  name: CSI3_D1_P
+  kind: in
+  net: CSI3_D1_P
+- pin: 94
+  name: CSI3_D1_N
+  kind: in
+  net: null
+  reason: NC on carrier rev-A
+- pin: 95
+  name: CSI3_CLK_P
+  kind: in
+  net: CSI3_CLK_P
+- pin: 96
+  name: CSI3_CLK_N
+  kind: in
+  net: null
+  reason: NC on carrier rev-A
+- pin: 97
+  name: CAM0_PWDN
+  kind: out
+  net: CAM0_PWDN
+- pin: 98
+  name: CAM1_PWDN
+  kind: out
+  net: CAM1_PWDN
+- pin: 99
+  name: CAM0_MCLK
+  kind: out
+  net: null
+  reason: NC on carrier rev-A
+- pin: 100
+  name: CAM1_MCLK
+  kind: out
+  net: null
+  reason: NC on carrier rev-A
+- pin: 101
+  name: CAM_I2C_SCL
+  kind: out
+  net: CAM_I2C_SCL
+- pin: 102
+  name: CAM_I2C_SDA
+  kind: io
+  net: CAM_I2C_SDA
+- pin: 103
+  name: CAN_RX
+  kind: in
+  net: CAN_RX
+- pin: 104
+  name: CAN_TX
+  kind: out
+  net: CAN_TX
+- pin: 105
+  name: UART0_TXD
+  kind: out
+  net: UART0_TXD
+- pin: 106
+  name: UART0_RXD
+  kind: in
+  net: UART0_RXD
+- pin: 107
+  name: UART0_RTS_N
+  kind: out
+  net: UART0_RTS_N
+- pin: 108
+  name: UART0_CTS_N
+  kind: in
+  net: UART0_CTS_N
+- pin: 109
+  name: UART1_TXD
+  kind: out
+  net: UART1_TXD
+- pin: 110
+  name: UART1_RXD
+  kind: in
+  net: UART1_RXD
+- pin: 111
+  name: UART1_RTS_N
+  kind: out
+  net: UART1_RTS_N
+- pin: 112
+  name: UART1_CTS_N
+  kind: in
+  net: UART1_CTS_N
+- pin: 113
+  name: UART2_TXD
+  kind: out
+  net: UART2_TXD
+- pin: 114
+  name: UART2_RXD
+  kind: in
+  net: UART2_RXD
+- pin: 115
+  name: SPI0_SCK
+  kind: out
+  net: SPI0_SCK
+- pin: 116
+  name: SPI0_MOSI
+  kind: out
+  net: SPI0_MOSI
+- pin: 117
+  name: SPI0_MISO
+  kind: in
+  net: SPI0_MISO
+- pin: 118
+  name: SPI0_CS0_N
+  kind: out
+  net: SPI0_CS0_N
+- pin: 119
+  name: SPI0_CS1_N
+  kind: out
+  net: TP_SPI0_CS1_N
+- pin: 120
+  name: SPI1_SCK
+  kind: out
+  net: SPI1_SCK
+- pin: 121
+  name: SPI1_MOSI
+  kind: out
+  net: SPI1_MOSI
+- pin: 122
+  name: SPI1_MISO
+  kind: in
+  net: SPI1_MISO
+- pin: 123
+  name: SPI1_CS0_N
+  kind: out
+  net: SPI1_CS0_N
+- pin: 124
+  name: SPI1_CS1_N
+  kind: out
+  net: SPI1_CS1_N
+- pin: 125
+  name: I2C0_SCL
+  kind: out
+  net: I2C0_SCL
+- pin: 126
+  name: I2C0_SDA
+  kind: io
+  net: I2C0_SDA
+- pin: 127
+  name: I2C1_SCL
+  kind: out
+  net: I2C1_SCL
+- pin: 128
+  name: I2C1_SDA
+  kind: io
+  net: I2C1_SDA
+- pin: 129
+  name: I2C2_SCL
+  kind: out
+  net: TP_I2C2_SCL
+- pin: 130
+  name: I2C2_SDA
+  kind: io
+  net: TP_I2C2_SDA
+- pin: 131
+  name: I2S0_SCLK
+  kind: out
+  net: I2S0_SCLK
+- pin: 132
+  name: I2S0_FS
+  kind: out
+  net: I2S0_FS
+- pin: 133
+  name: I2S0_DIN
+  kind: in
+  net: I2S0_DIN
+- pin: 134
+  name: I2S0_DOUT
+  kind: out
+  net: I2S0_DOUT
+- pin: 135
+  name: I2S1_SCLK
+  kind: out
+  net: TP_I2S1_SCLK
+- pin: 136
+  name: I2S1_FS
+  kind: out
+  net: TP_I2S1_FS
+- pin: 137
+  name: I2S1_DIN
+  kind: in
+  net: TP_I2S1_DIN
+- pin: 138
+  name: I2S1_DOUT
+  kind: out
+  net: TP_I2S1_DOUT
+- pin: 139
+  name: DMIC_CLK
+  kind: out
+  net: TP_DMIC_CLK
+- pin: 140
+  name: DMIC_DAT
+  kind: in
+  net: TP_DMIC_DAT
+- pin: 141
+  name: GPIO00
+  kind: io
+  net: GPIO00
+- pin: 142
+  name: GPIO01
+  kind: io
+  net: GNSS_PPS_1V8
+- pin: 143
+  name: GPIO02
+  kind: io
+  net: WWAN_W_DISABLE1_N
+- pin: 144
+  name: GPIO03
+  kind: io
+  net: WWAN_RESET_N
+- pin: 145
+  name: GPIO04
+  kind: io
+  net: WLAN_W_DISABLE_N
+- pin: 146
+  name: GPIO05
+  kind: io
+  net: BT_W_DISABLE_N
+- pin: 147
+  name: GPIO06
+  kind: io
+  net: GMSL_PWDN_N
+- pin: 148
+  name: GPIO07
+  kind: io
+  net: MCU_IRQ_1V8
+- pin: 149
+  name: GPIO08
+  kind: io
+  net: FAN_TACH_1V8
+- pin: 150
+  name: GPIO09
+  kind: io
+  net: GPIO09_LED_SYS
+- pin: 151
+  name: GPIO10
+  kind: io
+  net: GPIO10_LED_OS
+- pin: 152
+  name: GPIO11
+  kind: io
+  net: GPIO11_LED_HW
+- pin: 153
+  name: GPIO12
+  kind: io
+  net: GMSL_ERRB
+- pin: 154
+  name: GPIO13
+  kind: io
+  net: EXP_INT_N
+- pin: 155
+  name: GPIO14
+  kind: io
+  net: FAN_PWM_1V8
+- pin: 156
+  name: CLK_32K_OUT
+  kind: out
+  net: CLK_32K_OUT
+- pin: 157
+  name: FORCE_RECOVERY_N
+  kind: in
+  net: FORCE_RECOVERY_N
+- pin: 158
+  name: MODULE_ID
+  kind: io
+  net: MODULE_ID
+- pin: 159
+  name: MOD_SLEEP_N
+  kind: out
+  net: SOM_MOD_SLEEP_N
+- pin: 160
+  name: PMIC_BBAT
+  kind: pwr
+  net: PMIC_BBAT
+- pin: 161
+  name: POWER_EN
+  kind: in
+  net: SOM_POWER_EN
+- pin: 162
+  name: SYS_RESET_N
+  kind: out
+  net: SYS_RESET_N
+- pin: 163
+  name: SLEEP_WAKE_N
+  kind: in
+  net: SOM_SLEEP_WAKE_N
+- pin: 164
+  name: SHUTDOWN_REQ_N
+  kind: out
+  net: SHUTDOWN_REQ_N
+- pin: 165
+  name: PCIE0_CLK_P
+  kind: in
+  net: PCIE0_CLK_P
+- pin: 166
+  name: PCIE0_CLK_N
+  kind: in
+  net: PCIE0_CLK_N
+- pin: 167
+  name: PCIE0_CLKREQ_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 168
+  name: PCIE0_RST_N
+  kind: out
+  net: null
+  reason: NC on carrier rev-A
+- pin: 169
+  name: PCIE1_CLK_P
+  kind: in
+  net: null
+  reason: NC on carrier rev-A
+- pin: 170
+  name: PCIE1_CLK_N
+  kind: in
+  net: null
+  reason: NC on carrier rev-A
+- pin: 171
+  name: PCIE1_CLKREQ_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 172
+  name: PCIE1_RST_N
+  kind: out
+  net: null
+  reason: NC on carrier rev-A
+- pin: 173
+  name: PCIE2_CLK_P
+  kind: in
+  net: null
+  reason: NC on carrier rev-A
+- pin: 174
+  name: PCIE2_CLK_N
+  kind: in
+  net: null
+  reason: NC on carrier rev-A
+- pin: 175
+  name: PCIE2_RST_N
+  kind: out
+  net: null
+  reason: NC on carrier rev-A
+- pin: 176
+  name: PCIE2_CLKREQ_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 177
+  name: PCIE_WAKE_N
+  kind: in
+  net: null
+  reason: NC on carrier rev-A
+- pin: 178
+  name: VDD_IN
+  kind: pwr
+  net: VDD_SOM
+- pin: 179
+  name: VDD_IN
+  kind: pwr
+  net: null
+  reason: NC on carrier rev-A
+- pin: 180
+  name: VDD_IN
+  kind: pwr
+  net: null
+  reason: NC on carrier rev-A
+- pin: 181
+  name: VDD_IN
+  kind: pwr
+  net: null
+  reason: NC on carrier rev-A
+- pin: 182
+  name: VDD_IN
+  kind: pwr
+  net: null
+  reason: NC on carrier rev-A
+- pin: 183
+  name: VDD_IN
+  kind: pwr
+  net: null
+  reason: NC on carrier rev-A
+- pin: 184
+  name: VDD_IN
+  kind: pwr
+  net: null
+  reason: NC on carrier rev-A
+- pin: 185
+  name: VDD_IN
+  kind: pwr
+  net: null
+  reason: NC on carrier rev-A
+- pin: 186
+  name: VDD_IN
+  kind: pwr
+  net: null
+  reason: NC on carrier rev-A
+- pin: 187
+  name: VDD_IN
+  kind: pwr
+  net: null
+  reason: NC on carrier rev-A
+- pin: 188
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 189
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 190
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 191
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 192
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 193
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 194
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 195
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 196
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 197
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 198
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 199
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 200
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 201
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 202
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 203
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 204
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 205
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 206
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 207
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 208
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 209
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 210
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 211
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 212
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 213
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 214
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 215
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 216
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 217
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 218
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 219
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 220
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 221
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 222
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 223
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 224
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 225
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 226
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 227
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 228
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 229
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 230
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 231
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 232
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 233
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 234
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 235
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 236
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 237
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 238
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 239
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 240
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 241
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 242
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 243
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 244
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 245
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 246
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 247
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 248
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 249
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 250
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 251
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 252
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 253
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 254
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 255
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 256
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 257
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 258
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 259
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null
+- pin: 260
+  name: NC
+  kind: nc
+  reason: reserved / not used on carrier rev-A
+  net: null

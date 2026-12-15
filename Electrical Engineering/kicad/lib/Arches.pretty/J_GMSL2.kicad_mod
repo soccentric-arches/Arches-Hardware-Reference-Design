@@ -1,0 +1,116 @@
+(footprint "J_GMSL2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "964d8868-3c68-4b99-bfbc-a00ac6bffc29")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "J_GMSL2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3c3b510a-01df-4ab9-ab6f-86759d91a455")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "525b0522-bfa7-4747-a068-3d5275906f5f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e8c2e0a-b8b2-43e4-a296-92d8edaa82ba")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -5.5 -6.5)
+		(end 5.5 6.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1a9bfaa0-51f4-431d-a154-f00314448fca")
+	)
+	(fp_rect
+		(start -5.75 -6.9)
+		(end 5.75 6.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a2a9cc1a-5156-4d6b-aa3b-3182d828edf4")
+	)
+	(fp_rect
+		(start -5.5 -6.5)
+		(end 5.5 6.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c92d354c-ae80-44ca-893f-878cdd155762")
+	)
+	(pad "1" smd rect
+		(at -0.8 -2.9)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d47182b4-7807-4795-ad0b-a29a5f33b9a7")
+	)
+	(pad "2" smd rect
+		(at 0.8 -2.9)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "65076a22-4421-487e-8ef6-320bae75b8cc")
+	)
+	(pad "3" smd rect
+		(at 0 6.2)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "f7cf0540-8396-47b9-b7ae-e8265baa050d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Arches.3dshapes/J_GMSL2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

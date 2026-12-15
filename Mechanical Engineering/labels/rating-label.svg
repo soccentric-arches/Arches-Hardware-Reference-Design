@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120mm" height="62mm" viewBox="0 0 120 62">
+<rect width="120" height="62" fill="white" stroke="black" stroke-width="0.2"/>
+<text x="3" y="5" font-family="sans-serif" font-size="2.2" font-weight="bold">Arches rev-A rating label (UL 969)</text>
+<text x="3" y="10.0" font-family="sans-serif" font-size="1.5">Arches rev-A</text>
+<text x="3" y="14.5" font-family="sans-serif" font-size="1.5">Supply: 9-36 V DC, 105 W max</text>
+<text x="3" y="19.0" font-family="sans-serif" font-size="1.5">DC only. 48 V not supported.</text>
+<text x="3" y="23.5" font-family="sans-serif" font-size="1.5">IP40 (ports mated or dust-capped)</text>
+<text x="3" y="28.0" font-family="sans-serif" font-size="1.5">0..+50 C fanless 15 W; 25 W to +40 C; MAXN_SUPER to +35 C; fan kit to +50 C</text>
+<text x="3" y="32.5" font-family="sans-serif" font-size="1.5">Model / Serial QR</text>
+<text x="3" y="37.0" font-family="sans-serif" font-size="1.5">Manufacturer: SoCcentric  <<CONTACT>></text>
+<text x="3" y="41.5" font-family="sans-serif" font-size="1.5">Compliance: CE, UKCA, FCC SDoC, WEEE, RoHS 3</text>
+</svg>

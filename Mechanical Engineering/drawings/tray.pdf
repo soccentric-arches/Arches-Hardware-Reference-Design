@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 1191] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 974 >>
+stream
+BT /F1 9 Tf 30 810 Td
+(Arches rev-A enclosure - tray) Tj
+0 -12 Td
+(Tray - 6061-T6 CNC, bead blast + Type II anodise black \(10-15 um\)) Tj
+0 -12 Td
+(Outer body 218.0 x 157.0 x 39.0 mm, wall 3.0 side / 4.0 front-rear) Tj
+0 -12 Td
+(Window wall thickness 2.0 +/-0.1 mm \(pocketed from inside\); min web >=1.2 mm) Tj
+0 -12 Td
+(5 PCB bosses OD8 at H1-H5: positions true position D0.1, top Z=6.00 +/-0.05) Tj
+0 -12 Td
+(Boss threads M3 x 7; 14 lid screw lugs M3 x 6, lug D7) Tj
+0 -12 Td
+(Side ledges Z=9.0 top \(6.00 above floor top\), width 3.0 mm) Tj
+0 -12 Td
+(Front/rear windows per interface.yaml edge_connectors +/-0.1 mm) Tj
+0 -12 Td
+(Side bulkheads: 4x WWAN + FAN_EXT \(left\), 2x WiFi + GNSS + CSI slot \(right\)) Tj
+0 -12 Td
+(4 mounting flanges 4.0 mm thick, 12.0 mm extension, M5 slots 5.5 x 10) Tj
+0 -12 Td
+(Bonding faces: boss tops and wall-top strip masked from anodise) Tj
+0 -12 Td
+(General tolerance ISO 2768-mK; edge break 0.3-0.5 mm; flatness wall tops 0.05) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000242 00000 n 
+0000001267 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1337
+%%EOF

@@ -1,0 +1,144 @@
+(footprint "J_ENC2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "0f8e77da-cc3e-4fd8-9f9c-1294cb905c24")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "J_ENC2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "fe06e04e-eca3-4192-8099-7b9cf180eeb6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b71ed3f7-f5f4-4f7b-a244-bebc5083b2cf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ac39f6a-b55a-4101-ad43-97c9ea5a8658")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -6.2 -3)
+		(end 6.2 3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "58d99517-9798-48e9-b9c1-718a04545a2a")
+	)
+	(fp_rect
+		(start -6.45 -3.265)
+		(end 6.45 3.265)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e842d8fd-482b-4e70-9c4c-201059bbc3f6")
+	)
+	(fp_rect
+		(start -6.2 -3)
+		(end 6.2 3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "75e19647-04fd-4870-a5f8-dd0472641499")
+	)
+	(pad "2" smd rect
+		(at -0.8 -2.7)
+		(size 0.55 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ccae5d06-4bee-46a8-a7ab-acc458684d55")
+	)
+	(pad "3" smd rect
+		(at 0.799999 -2.7)
+		(size 0.55 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "136a8c9c-8f3e-490f-9c23-884a41eb8d5a")
+	)
+	(pad "4" smd rect
+		(at 2.4 -2.7)
+		(size 0.55 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "33f8b2de-45c2-48c7-85e0-c9e1fe0e9330")
+	)
+	(pad "5" smd rect
+		(at -2.4 -0.6)
+		(size 0.55 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "2080785e-c3d0-4626-8d00-d89e9faf24e0")
+	)
+	(pad "6" smd rect
+		(at -0.8 -0.6)
+		(size 0.55 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "fa6d9fbd-c751-4e38-9069-4613b8b99871")
+	)
+	(pad "7" smd rect
+		(at 0.799999 -0.6)
+		(size 0.55 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "3cdad9de-4079-4b55-afaf-fd6b6ee2b710")
+	)
+	(pad "8" smd rect
+		(at 2.4 -0.6)
+		(size 0.55 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "99c98130-7fea-4c85-9209-8a52575fe3dc")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Arches.3dshapes/J_ENC2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,190 @@
+# soccentric-arches — EE/ME interface contract (single source of truth for geometry)
+# Units: mm. Origin = PCB lower-left corner (KiCad aux/drill origin), board bottom face at Z = 0.
+# +X along the FRONT edge (Y = 0), +Y toward the REAR edge, +Z up (toward the heatsink lid).
+# "front" = field-wiring panel (Y = 0). "rear" = computer/RF panel (Y = board.height = 145).
+# EE: place every item below at these coordinates (tools/check_placement.py, tolerance 0.10 mm).
+# ME: cut every opening from this file (enclosure/generate.py reads it). Neither side edits it
+#     alone: changes go through docs/yaml-change-request.md and are applied to both builds.
+# Schema 2 (rev-A review, issues.md ISS-010/017/022/025-031/042/043/044/057/060/063/064).
+schema_version: 2
+product: Arches
+revision: A
+board:
+  width: 210.0                 # X
+  height: 145.0                # Y
+  thickness: 1.6
+  thickness_tol: 0.16          # ±10 % (fab note)
+  layers: 8
+  corner_radius: 3.0
+  side_keepout:                # X edges (X = 0 and X = 210) sit on enclosure ledges
+    width: 4.0                 # no components and no courtyards inside this strip
+  edge_rules:                  # ONE rule set; DRC (EE §11.3) and check_placement read these numbers
+    outer_copper_to_edge: 0.5  # every edge, every outer-layer copper object except fe_ledge_pads
+    plane_to_edge: 1.0         # inner-layer pours
+    fe_ledge_pads:             # bottom-side (B.Cu) exposed ENIG pads that rest on the tray ledges, net FE
+      - {ref: FE_L1, x1: 0.5,   y1: 34.0,  x2: 3.5,   y2: 50.0}
+      - {ref: FE_L2, x1: 206.5, y1: 34.0,  x2: 209.5, y2: 50.0}
+      - {ref: FE_L3, x1: 0.5,   y1: 107.0, x2: 3.5,   y2: 123.0}
+      - {ref: FE_L4, x1: 206.5, y1: 107.0, x2: 209.5, y2: 123.0}
+  component_height_max_top: 22.0     # above PCB top, except items with their own `height` and height_exempt: true
+  component_height_max_bottom: 3.0   # bottom side: passives and ICs only (BT1 moved to the top side, ISS-018); tray floor clearance 6.0 - 3.0 = 3.0
+  min_web: 1.2                 # minimum metal web between any two wall openings after clearance (ME enforces)
+  wall_creepage_min: 2.0       # PCB edge / any live copper to an FE metal wall (IEC 60664-1, 36 V, PD2)
+mounting_holes:
+  # All plated, net FE (chassis). Board GND to FE through 1 MOhm || 10 nF 2 kV at each hole (EE 6.4, refdes FE_RC1..5).
+  # Screw M3x8 + serrated washer: engagement 8.0 - 1.6 - 0.5 = 5.9 mm >= 1.5 x D = 4.5 mm (ISS-024).
+  - {ref: H1, x: 6.0,   y: 42.0,  drill: 3.2, pad: 6.5, net: FE, keepout_radius: 4.0, screw: "M3x8 ISO 14580 A2 + serrated washer"}
+  - {ref: H2, x: 204.0, y: 42.0,  drill: 3.2, pad: 6.5, net: FE, keepout_radius: 4.0, screw: "M3x8 ISO 14580 A2 + serrated washer"}
+  - {ref: H3, x: 6.0,   y: 115.0, drill: 3.2, pad: 6.5, net: FE, keepout_radius: 4.0, screw: "M3x8 ISO 14580 A2 + serrated washer"}
+  - {ref: H4, x: 204.0, y: 115.0, drill: 3.2, pad: 6.5, net: FE, keepout_radius: 4.0, screw: "M3x8 ISO 14580 A2 + serrated washer"}
+  - {ref: H5, x: 92.0,  y: 50.0,  drill: 3.2, pad: 6.5, net: FE, keepout_radius: 3.5, screw: "M3x8 ISO 14580 A2 + serrated washer"}   # moved from (92, 62): clear of the 2280 nut at X=88 (ISS-031)
+module_standoffs:
+  # Jetson P3767 module fixing per DG-10931 §5.2: metal hex standoffs 4.5 mm A/F x 6.57 +/- 0.1 mm, M2.5,
+  # screws M2.5 x 3.7 pad head. Positions = module far-edge fixing holes on the 69.6 x 45 outline
+  # (module X 95.2-164.8, Y 72.0-117.0). ⚠ Confirm count and X/Y from the P3767 mechanical drawing at
+  # phase 1; any change is a YAML change request applied to both builds (ISS-017).
+  - {ref: SO1, x: 98.7,  y: 75.5, drill: 2.7, pad: 5.0, net: GND, height: 6.57, height_tol: 0.10, standoff: "M2.5 hex 4.5 A/F x 6.57, PEM SMTSO-M2.5-6.57 class ⚠ (SMT, reflowed)", screw: "M2.5x3.7 pad head"}
+  - {ref: SO2, x: 161.3, y: 75.5, drill: 2.7, pad: 5.0, net: GND, height: 6.57, height_tol: 0.10, standoff: "M2.5 hex 4.5 A/F x 6.57, PEM SMTSO-M2.5-6.57 class ⚠ (SMT, reflowed)", screw: "M2.5x3.7 pad head"}
+enclosure_reference:
+  concept: "machined 6061 base tray + machined/finned 6061 lid that is the Orin heatsink; front and rear walls are part of the tray"
+  pcb_bottom_z_in_enclosure: 6.0          # PCB bottom above inner tray floor (boss height 6.0)
+  inner_lid_z_from_pcb_bottom: 30.0       # inner face of the lid (outside the pedestal) above PCB bottom
+  side_wall_inner_x: [-1.0, 211.0]        # 1.0 mm to the X edges (no copper there except FE ledge pads)
+  front_wall_inner_y: -2.0                # 2.0 mm to the board edge = wall_creepage_min (ISS-022)
+  rear_wall_inner_y: 147.0
+  wall_thickness_at_connectors: 2.0       # front/rear walls are pocketed from inside to 2.0 at connector windows
+  cavity_corner_radius: 5.0               # inner pocket corners: centre offset 1.0 from the PCB R3 corner centre -> 1.0 mm clearance (ISS-057)
+  module_installation: "module is fitted to the PCB (30 deg insertion arc needs 43 mm above the PCB top) BEFORE the PCB goes into the tray; module swap = PCB out (ISS-040)"
+opening_rules:
+  # One rule set for every wall opening (ISS-025..029). The ME generator derives every window from these
+  # rules and the fields below; tools/check_openings.py compares the derived window with cutout_w/h (±0.1).
+  connector_face_datum: "mating face at the wall INNER face (Y = -2.0 front, 147.0 rear) ± 0.2: edge-connector footprints overhang the board edge by 2.0"
+  clr_metal: 0.30          # per side, machined aluminium
+  rule_body:      "window = connector body face outline + 2 x clr_metal (the plug's own shell passes through: plug shell length >= receptacle depth + wall)"
+  rule_overmould: "window = plug overmould envelope + 2 x clr_metal (plug shell too short to reach through the 2.0 wall, so the overmould enters the tunnel)"
+  rule_plug:      "window = mating plug housing outline + 2 x 0.5 (wire-to-board plugs: plug passes through, latch reachable)"
+  merge: "windows never merge; every web >= board.min_web. Wall-thinning pockets (inside) may merge."
+  sealing: "every window has an inner-face die-cut foam gasket (Poron 1.0 mm) closing the gap between window and connector body; IP40 applies with every port mated or dust-capped (ISS-021)"
+edge_connectors:
+  # x = connector centre line. z_center = opening centre above PCB TOP. cutout = FINAL window per opening_rules.
+  # height = top of part above PCB top (check_placement / ME interference); orientation = mating axis.
+  front:   # Y = 0, mating axis -Y
+    - {ref: J_PWR,   desc: "Main power 9-36 V DC: 1 VIN+, 2 VIN+, 3 IGN, 4 GND, 5 GND, 6 FE", mpn: "Molex Mini-Fit Jr 2x3 R/A 0039301060 ⚠ (mate 0039012060)", x: 16.0,  z_center: 5.4, rule: plug, cutout_w: 17.5, cutout_h: 11.5, height: 12.7, mate: minifit_6, label: "9-36V ⎓ IGN"}
+    - {ref: J_ESTOP, desc: "Safety: 1 ESTOP_A1, 2 ESTOP_A2, 3 ESTOP_B1, 4 ESTOP_B2, 5 SAFE_OUT1, 6 SAFE_OUT2, 7 RESET_IN, 8 GND_SAFE", mpn: "Molex Micro-Fit 3.0 2x4 R/A 0430450812 ⚠ (mate 0430250800)", x: 34.0,  z_center: 4.6, rule: plug, cutout_w: 14.5, cutout_h: 9.8, height: 9.9, mate: microfit_8, label: "E-STOP"}
+    - {ref: J_IO,    desc: "Load outputs + bumper inputs: 1-4 OUT1-4 (low-side), 5 OUT_VIN, 6 OUT_VIN, 7-10 DI1-4, 11 DI_COM, 12 OUT_GND", mpn: "Molex Micro-Fit 3.0 2x6 R/A 0430451212 ⚠", x: 54.0,  z_center: 4.6, rule: plug, cutout_w: 20.5, cutout_h: 9.8, height: 9.9, mate: microfit_12, label: "OUT1-4 / DI1-4"}
+    - {ref: J_CAN1,  desc: "Isolated CAN 2.0B (STM32 CAN1): 1 CAN_H, 2 CAN_L, 3 SHLD, 4 GND_ISO1", mpn: "Molex Micro-Fit 3.0 2x2 R/A 0430450412 ⚠", x: 71.5,  z_center: 4.6, rule: plug, cutout_w: 8.5, cutout_h: 9.8, height: 9.9, mate: microfit_4, label: "CAN1"}
+    - {ref: J_CAN2,  desc: "Isolated CAN 2.0B (STM32 CAN2): 1 CAN_H, 2 CAN_L, 3 SHLD, 4 GND_ISO2", mpn: "Molex Micro-Fit 3.0 2x2 R/A 0430450412 ⚠", x: 84.5,  z_center: 4.6, rule: plug, cutout_w: 8.5, cutout_h: 9.8, height: 9.9, mate: microfit_4, label: "CAN2"}
+    - {ref: J_SER1,  desc: "Isolated RS-485 (half duplex) / RS-232 (Orin UART1 = manifest ttyTHS0). RS-485 mode: 1 A, 2 B, 3 NC, 4 NC. RS-232 mode: 1 TXD, 2 RXD, 3 RTS, 4 CTS. 5 SHLD, 6 GND_ISO3", mpn: "Molex Micro-Fit 3.0 2x3 R/A 0430450612 ⚠", x: 101.0, z_center: 4.6, rule: plug, cutout_w: 11.5, cutout_h: 9.8, height: 9.9, mate: microfit_6, label: "RS485/232"}
+    - {ref: J_SER2,  desc: "RS-232 (Orin UART0 = manifest ttyTHS1), Pixhawk TELEM order: 1 +5V (0.5 A switch U_SW5), 2 TXD, 3 RXD, 4 CTS, 5 RTS, 6 GND", mpn: "JST SM06B-GHS-TB(LF)(SN)", x: 118.0, z_center: 2.1, rule: plug, cutout_w: 10.5, cutout_h: 5.0, height: 4.25, mate: gh_6, label: "RS232"}
+    - {ref: J_PWM,   desc: "8 PWM outputs (STM32 TIM1/TIM8, 3.3 V/5 V selectable): 1-8 PWM1-8, 9 +5V_SERVO_SENSE (no power), 10 GND", mpn: "JST SM10B-GHS-TB(LF)(SN)", x: 133.0, z_center: 2.1, rule: plug, cutout_w: 15.5, cutout_h: 5.0, height: 4.25, mate: gh_10, label: "PWM 1-8"}
+    - {ref: J_ENC1,  desc: "Differential encoder 1: 1 +5V_ENC, 2 A+, 3 A-, 4 B+, 5 B-, 6 Z+, 7 Z-, 8 GND", mpn: "JST SM08B-GHS-TB(LF)(SN)", x: 150.0, z_center: 2.1, rule: plug, cutout_w: 13.0, cutout_h: 5.0, height: 4.25, mate: gh_8, label: "ENC1"}
+    - {ref: J_ENC2,  desc: "Differential encoder 2 (pinout as J_ENC1)", mpn: "JST SM08B-GHS-TB(LF)(SN)", x: 165.5, z_center: 2.1, rule: plug, cutout_w: 13.0, cutout_h: 5.0, height: 4.25, mate: gh_8, label: "ENC2"}
+    - {ref: J_ENC3,  desc: "Differential encoder 3", mpn: "JST SM08B-GHS-TB(LF)(SN)", x: 181.0, z_center: 2.1, rule: plug, cutout_w: 13.0, cutout_h: 5.0, height: 4.25, mate: gh_8, label: "ENC3"}
+    - {ref: J_ENC4,  desc: "Differential encoder 4", mpn: "JST SM08B-GHS-TB(LF)(SN)", x: 196.5, z_center: 2.1, rule: plug, cutout_w: 13.0, cutout_h: 5.0, height: 4.25, mate: gh_8, label: "ENC4"}
+  rear:    # Y = 145, mating axis +Y
+    - {ref: J_SVC,   desc: "Service USB-C (USB 2.0 device) -> FT4232H directly (ch A Orin console, ch B STM32 SWD, ch C STM32 console/test port, ch D control GPIO). Orin USB0 is NOT on this connector (J_REC, internal)", mpn: "GCT USB4105-GF-A ⚠", x: 12.0,  z_center: 1.6, rule: overmould, plug_overmould: [12.35, 6.5], cutout_w: 12.95, cutout_h: 7.1, height: 3.31, mate: usbc_plug, label: "SERVICE"}
+    - {ref: SW_RST,  desc: "Reset pushbutton (SYS_RESET# via STM32/EC), side-actuated, pinhole tool", mpn: "Omron B3F-3152 ⚠ (right-angle THT tactile, actuator axis parallel to the PCB)", x: 24.0,  z_center: 3.5, actuation: "+Y", rule: body, cutout_w: 1.6, cutout_h: 1.6, height: 7.3, mate: pinhole_tool, label: "RST"}
+    - {ref: SW_PWR,  desc: "Power pushbutton (to STM32 EC), side-actuated, POM plunger in the rear wall", mpn: "Omron B3F-3152 ⚠ (right-angle THT tactile)", x: 31.0,  z_center: 3.5, actuation: "+Y", rule: body, cutout_w: 4.0, cutout_h: 4.0, height: 7.3, mate: plunger, label: "⏻"}
+    - {ref: J_DP,    desc: "DisplayPort 1.4a (NX) / 1.2 (Nano) from module DP1; DP only (no TMDS level shifter, so passive DP++ HDMI adapters are not supported)", mpn: "Amphenol DP1RD20JQ1R400 ⚠ or Molex 47272-0001", x: 46.0,  z_center: 3.0, rule: overmould, plug_overmould: [19.0, 9.0], cutout_w: 19.6, cutout_h: 9.6, height: 6.1, mate: dp_plug, label: "DP"}
+    - {ref: J_USB3,  desc: "2x USB-A 3.2 stacked (top: USBSS0 direct 10 Gbps; bottom: hub port 1, 5 Gbps)", mpn: "Amphenol GSB4211311WEU ⚠ (stacked USB 3.x Type-A)", x: 66.0,  z_center: 7.6, rule: body, cutout_w: 14.6, cutout_h: 15.6, height: 15.3, mate: usba_plug_x2, label: "USB"}
+    - {ref: J_ETH0,  desc: "1000BASE-T from module GbE, RJ45 with magnetics and LEDs", mpn: "Würth 7499111121A ⚠ (RJ45 magjack, 1G, LEDs)", x: 85.0,  z_center: 6.8, rule: body, cutout_w: 16.6, cutout_h: 14.2, height: 13.5, mate: rj45_plug, label: "ETH 1G"}
+    - {ref: J_ETH1,  desc: "2.5GBASE-T (Intel i226-IT on PCIe2), M12 X-coded 8-pin female, PCB right-angle with panel nut (outside); plug coupling nut swing Ø20", mpn: "Phoenix Contact M12 X-coded PCB R/A 1436725 ⚠ (verify X-coding and panel-mount style)", x: 106.0, z_center: 9.5, rule: body, cutout_w: 16.2, cutout_h: 16.2, height: 19.0, height_exempt: true, mate: m12_x, label: "ETH 2.5G LIDAR"}
+    - {ref: J_CAN0,  desc: "CAN FD (Orin MTTCAN, non-isolated), DroneCAN/Pixhawk order: 1 +5V (0.5 A switch U_SW4), 2 CAN_H, 3 CAN_L, 4 GND", mpn: "JST SM04B-GHS-TB(LF)(SN)", x: 121.0, z_center: 2.1, rule: plug, cutout_w: 8.0, cutout_h: 5.0, height: 4.25, mate: gh_4, label: "CAN FD"}
+    - {ref: J_SMB,   desc: "Battery SMBus (STM32 I2C1): 1 +3V3_SMB (100 mA switch U_SW7 + PTC + TVS), 2 SMB_CLK, 3 SMB_DAT, 4 SMB_ALERT#, 5 GND", mpn: "JST SM05B-GHS-TB(LF)(SN)", x: 132.0, z_center: 2.1, rule: plug, cutout_w: 9.2, cutout_h: 5.0, height: 4.25, mate: gh_5, label: "BMS"}
+    - {ref: J_GMSL1, desc: "GMSL2 camera 1 + PoC 12 V (FULL variant), FAKRA Z (water blue)", mpn: "Rosenberger 59S2AX-400A5-Z ⚠", x: 146.0, z_center: 5.0, rule: body, round_d: 11.6, cutout_w: 11.6, cutout_h: 11.6, height: 13.0, mate: fakra, label: "CAM1", variant: FULL}
+    - {ref: J_GMSL2, desc: "GMSL2 camera 2 + PoC", mpn: "Rosenberger 59S2AX-400A5-Z ⚠", x: 160.0, z_center: 5.0, rule: body, round_d: 11.6, cutout_w: 11.6, cutout_h: 11.6, height: 13.0, mate: fakra, label: "CAM2", variant: FULL}
+    - {ref: J_GMSL3, desc: "GMSL2 camera 3 + PoC", mpn: "Rosenberger 59S2AX-400A5-Z ⚠", x: 174.0, z_center: 5.0, rule: body, round_d: 11.6, cutout_w: 11.6, cutout_h: 11.6, height: 13.0, mate: fakra, label: "CAM3", variant: FULL}
+    - {ref: J_GMSL4, desc: "GMSL2 camera 4 + PoC", mpn: "Rosenberger 59S2AX-400A5-Z ⚠", x: 188.0, z_center: 5.0, rule: body, round_d: 11.6, cutout_w: 11.6, cutout_h: 11.6, height: 13.0, mate: fakra, label: "CAM4", variant: FULL}
+panel_items:
+  # Not on the PCB edge: bulkheads in the enclosure walls, cabled to the board.
+  # wall: left (X = -1 inner face), right (X = 211 inner face). y = position along the wall,
+  # z = centre above PCB TOP. All bulkheads: EPDM O-ring under the outer flange (IP40, ISS-021).
+  - {ref: ANT_WWAN1, wall: left,  y: 45.0,  z: 14.0, type: "SMA-F bulkhead, D-cut, O-ring", cable: "MHF4 -> SMA 150 mm to M.2 B-key ANT0", label: "5G 1"}
+  - {ref: ANT_WWAN2, wall: left,  y: 67.0,  z: 14.0, type: "SMA-F bulkhead, D-cut, O-ring", cable: "MHF4 -> SMA 150 mm ANT1", label: "5G 2"}
+  - {ref: ANT_WWAN3, wall: left,  y: 89.0,  z: 14.0, type: "SMA-F bulkhead, D-cut, O-ring", cable: "MHF4 -> SMA 150 mm ANT2", label: "5G 3"}
+  - {ref: ANT_WWAN4, wall: left,  y: 111.0, z: 14.0, type: "SMA-F bulkhead, D-cut, O-ring", cable: "MHF4 -> SMA 150 mm ANT3", label: "5G 4"}
+  - {ref: FAN_EXT,   wall: left,  y: 132.0, z: 14.0, type: "M8 A-coded 4-pin female panel connector, front-fastened, O-ring, with wires to a Molex 47054-1000 housing ⚠", cable: "internal lead 120 mm to J_FAN", label: "FAN", note: "fan-kit feed-through (ISS-020); blanking cap fitted when no fan kit"}
+  - {ref: ANT_WIFI1, wall: right, y: 50.0,  z: 14.0, type: "RP-SMA-F bulkhead, D-cut, O-ring", cable: "MHF4 -> RP-SMA 150 mm to M.2 E-key MAIN", label: "WiFi 1"}
+  - {ref: ANT_WIFI2, wall: right, y: 72.0,  z: 14.0, type: "RP-SMA-F bulkhead, D-cut, O-ring", cable: "MHF4 -> RP-SMA 150 mm AUX", label: "WiFi 2"}
+  - {ref: ANT_GNSS,  wall: right, y: 92.0,  z: 14.0, type: "SMA-F bulkhead, D-cut, O-ring, active antenna 3.3 V bias", cable: "U.FL -> SMA 150 mm to U_GNSS RF_IN", label: "GNSS"}
+  - {ref: CAM_SLOT,  wall: right, y: 110.0, z: 8.0, w: 13.0, h: 4.0, type: "FFC feed-through: two 22-pin 0.5 mm FFCs (12.0 mm wide each) stacked with a 0.5 mm spacer; slot = 12.0 + 2 x 0.5 by 2 x 0.15 + 0.5 + clearance; clamped and sealed by CamSlotCover (closed-cell EPDM both faces)", label: "CSI", note: "moved from the rear wall: no room for 2 FFC side by side (ISS-028)"}
+internal_parts:
+  # x, y = part reference point (centre unless noted); rot in degrees; side top unless noted; height above PCB top.
+  - {ref: J_SOM,   desc: "260-pin SO-DIMM socket for Jetson Orin NX/Nano (P3767), 0.5 mm pitch, module lies over +Y→-Y", mpn: "TE 2309413-1 ⚠ (NVIDIA-listed SO-DIMM; verify in the DG-10931 supported-parts table)", x: 130.0, y: 117.0, rot: 0, height: 9.2, note: "module body X 95.2-164.8, Y 72.0-117.0 (69.6 x 45.0); module fixed by SO1/SO2 standoffs"}
+  - {ref: J_M2M,   desc: "M.2 M-key 2280 NVMe socket (PCIe0 x4)", mpn: "TE 2199230-4 ⚠ (M.2 M-key, 4.2 mm height)", x: 8.0, y: 62.0, rot: 0, height: 4.2, card_direction: "+X", card_length: 80, standoff: "M2 PEM SMT nut at X=88, Y=62 (2280); also pads for 2242 (X=50) and 2260 (X=68)"}
+  - {ref: J_M2B,   desc: "M.2 B-key 3052 WWAN socket (USB 3 + USB 2 via hub, SIM)", mpn: "TE 2199230-3 ⚠ (B-key)", x: 8.0, y: 94.0, rot: 0, height: 4.2, card_direction: "+X", card_length: 52, standoff: "M2 SMT nut at X=60, Y=94; also 3042 at X=50"}
+  - {ref: J_M2E,   desc: "M.2 E-key 2230 Wi-Fi/BT socket (PCIe1 x1 + USB 2 via hub)", mpn: "TE 2199230-6 ⚠ (E-key)", x: 63.0, y: 90.0, rot: 0, height: 4.2, card_direction: "+X", card_length: 30, standoff: "M2 SMT nut at X=93, Y=90"}
+  - {ref: J_SIM,   desc: "nano-SIM push-push holder (WWAN SIM1)", mpn: "Molex 104224-0820 ⚠ (nano-SIM push-push)", x: 66.0, y: 118.0, rot: 0, height: 1.4}
+  - {ref: U_ESIM,  desc: "eSIM MFF2 (WWAN SIM2), DNP by default", mpn: "MFF2 footprint per GSMA SGP.22 / ETSI TS 102 671", x: 18.0, y: 118.0, rot: 0, height: 0.9}
+  - {ref: J_REC,   desc: "Internal USB-C (USB 2.0 device) wired DIRECTLY to Orin USB0 (recovery / l4t_initrd_flash / device mode), reachable with the lid off; per DG Fig. 7-1 (ISS-011)", mpn: "vertical (top-entry) USB-C 2.0 receptacle, GCT USB4125 family ⚠ (verify the vertical variant at phase 2)", x: 26.0, y: 132.0, rot: 0, height: 8.0, note: "top-entry: the cable is plugged from above with the lid removed; no part within 3 mm of the receptacle outline taller than 3 mm"}
+  - {ref: SW_REC,  desc: "Force-recovery pushbutton (FORCE_RECOVERY# + REC_BTN_SENSE), internal, next to J_REC; also asserted by FT4232H ch D from J_SVC", mpn: "Omron B3F-1000 ⚠ (vertical tactile, top actuated)", x: 36.0, y: 132.0, rot: 0, height: 4.3}
+  - {ref: U_MCU,   desc: "STM32F767ZIT6 LQFP144 (real-time co-processor + embedded controller)", mpn: "STM32F767ZIT6", x: 180.0, y: 58.0, rot: 0, height: 1.6}
+  - {ref: U_IMU,   desc: "BMI088 IMU (accel + gyro), on SPI2 of the STM32; place at the board's mass centre, no slots/vias under it", mpn: "Bosch BMI088", x: 130.0, y: 44.0, rot: 0, height: 1.0}
+  - {ref: U_GNSS,  desc: "u-blox ZED-F9P GNSS RTK module", mpn: "u-blox ZED-F9P-04B ⚠", x: 185.0, y: 88.0, rot: 0, height: 2.4}
+  - {ref: U_DES,   desc: "MAX96712 quad GMSL2 deserializer (FULL). CSI0_D1 P/N is crossed on the module: route module CSI0_D1_P -> DES D1N and CSI0_D1_N -> DES D1P (DG Table 10-1 note, ISS-012)", mpn: "Analog Devices MAX96712GTB/V+ ⚠", x: 163.0, y: 128.0, rot: 0, height: 0.9, variant: FULL}
+  - {ref: U_ETH1,  desc: "Intel i226-IT 2.5GbE controller on PCIe2", mpn: "Intel I226-IT (SLNNH) ⚠", x: 112.0, y: 122.0, rot: 0, height: 0.9}
+  - {ref: J_CAM0,  desc: "22-pin 0.5 mm FPC, CSI2 (2-lane) = manifest cam0, Raspberry-Pi-camera pinout; FFC exits +X to CAM_SLOT", mpn: "Hirose FH12-22S-0.5SH(55)", x: 188.0, y: 110.0, rot: 90, height: 2.0}
+  - {ref: J_CAM1,  desc: "22-pin 0.5 mm FPC, CSI3 (2-lane) = manifest cam1; FFC exits +X to CAM_SLOT (stacked above the cam0 FFC)", mpn: "Hirose FH12-22S-0.5SH(55)", x: 199.0, y: 110.0, rot: 90, height: 2.0}
+  - {ref: J_EXP,   desc: "40-pin 2x20 2.54 mm SERVICE-ONLY expansion header (internal, lid off); pin map in EE §9.1, not pin-identical to the dev-kit header (ISS-015)", mpn: "Samtec TSW-120-07-G-D ⚠", x: 160.0, y: 32.0, rot: 0, height: 8.5}
+  - {ref: J_FAN,   desc: "4-pin fan header (5 V, PWM from Orin GPIO14/pin 230 via Q_FAN1, tach to GPIO08/pin 208 via Q_FAN2) for the fan kit; wired to FAN_EXT on the left wall", mpn: "Molex 47053-1000 ⚠", x: 12.0, y: 126.0, rot: 90, height: 6.4}
+  - {ref: J_SWD,   desc: "STM32 10-pin 1.27 mm Cortex debug header", mpn: "Samtec FTSH-105-01-L-DV-K ⚠", x: 200.0, y: 48.0, rot: 90, height: 4.9}
+  - {ref: J_TC,    desc: "STM32 Tag-Connect TC2030-CTX-NL footprint (no legs, production programming)", mpn: "TC2030-CTX-NL footprint", x: 166.0, y: 44.0, rot: 0, height: 0.0}
+  - {ref: J_DBG,   desc: "Orin debug UART2 3-pin JST-SH (via U_LS2, 3.3 V side) in parallel with FT4232H ch A (via 1 k series)", mpn: "JST SM03B-SRSS-TB", x: 128.0, y: 60.0, rot: 0, height: 2.9}
+  - {ref: BT1,     desc: "CR2032 holder for module RTC (PMIC_BBAT), TOP side (moved from bottom, ISS-018); cell retained by the holder spring + one RTV dot per assembly drawing", mpn: "Keystone 3034 ⚠", x: 44.0, y: 119.5, rot: 0, height: 5.5}
+  - {ref: K1,      desc: "Force-guided safety relay channel A (2a2b: NO1 SAFE_OUT, NO2 seal-in, NC1 feedback, NC2 reset start-check)", mpn: "Panasonic SFS2-L-DC5V ⚠ (EN 61810-3 Type A, non-latching: verify the -L suffix)", x: 30.0, y: 24.0, rot: 90, height: 11.0}
+  - {ref: K2,      desc: "Force-guided safety relay channel B (as K1)", mpn: "Panasonic SFS2-L-DC5V ⚠", x: 39.0, y: 24.0, rot: 90, height: 11.0}
+  - {ref: K3,      desc: "Reset relay (2 Form A used): bridges the K1/K2 seal-in contacts for the reset pulse; coil supplied through K1 NC2 + K2 NC2 in series", mpn: "Panasonic TQ2-5V ⚠", x: 22.0, y: 30.0, rot: 0, height: 5.0}
+  - {ref: SW_CFG,  desc: "4-pos DIP: 1 CAN1 term, 2 CAN2 term (parallel to software photo-relays), 3 SER1 termination, 4 PWM level 5 V", mpn: "C&K TDA04H0SB1 ⚠", x: 112.0, y: 30.0, rot: 0, height: 2.5}
+leds:
+  # Top-side SMD LEDs; light pipes go vertically up through the lid's fin-free label strip.
+  light_pipe_axis: "+Z"
+  items:
+    - {ref: LED_PWR,   x: 16.0, y: 41.0, color: green, function: "VIN_PROT present"}
+    - {ref: LED_SYS,   x: 22.0, y: 41.0, color: green, function: "manifest gpio-led-system (Orin GPIO09)"}
+    - {ref: LED_OS,    x: 28.0, y: 41.0, color: green, function: "manifest gpio-led-os (Orin GPIO10)"}
+    - {ref: LED_HW,    x: 34.0, y: 41.0, color: amber, function: "manifest gpio-led-hardware (Orin GPIO11)"}
+    - {ref: LED_MCU,   x: 40.0, y: 41.0, color: green, function: "STM32 heartbeat"}
+    - {ref: LED_ESTOP, x: 46.0, y: 41.0, color: red,   function: "safety chain open (hardware-driven from K1/K2 feedback)"}
+    - {ref: LED_CAN1,  x: 16.0, y: 46.0, color: green, function: "CAN1 activity"}
+    - {ref: LED_CAN2,  x: 21.0, y: 46.0, color: green, function: "CAN2 activity"}
+    - {ref: LED_OUT1,  x: 26.0, y: 46.0, color: amber, function: "OUT1 on"}
+    - {ref: LED_OUT2,  x: 31.0, y: 46.0, color: amber, function: "OUT2 on"}
+    - {ref: LED_OUT3,  x: 36.0, y: 46.0, color: amber, function: "OUT3 on"}
+    - {ref: LED_OUT4,  x: 41.0, y: 46.0, color: amber, function: "OUT4 on"}
+light_pipe:
+  diameter_status_leds: 3.0     # LED_PWR..LED_ESTOP
+  diameter_channel_leds: 2.0    # LED_CAN*, LED_OUT*
+  led_package: "0603 top-view (0.8 mm tall); pipe entry face 0.3 mm above LED"
+  length: 31.3                  # lid outer face (30.0 + 4.0) - LED top (1.6 + 0.8) - 0.3 (ISS-062)
+  sealing: "light pipes with an integral flange + EPDM O-ring on the lid outer face (Bivar PLP2/VLP flange type ⚠), not plain press-fit"
+heat_sources:
+  # id = heat-source name (NOT a placement refdes); part = the BOM refdes it belongs to; on_card: true = heat is on a
+  # plug-in module/card, so check_placement does not place it (ISS-043/044).
+  - {id: HS_SOM,   part: J_SOM, on_card: true, desc: "Jetson module thermal transfer plate (TTP) top face", x: 130.0, y: 94.5, size_x: 69.6, size_y: 45.0, top_z_from_pcb_top: "6.57 (standoff) + module PCB + TTP stack per P3767 drawing ⚠ (≈ 11.5)", w_typ: 15.0, w_max: 40.0, interface: "lid pedestal + 0.25 mm PTM7950 over the whole TTP"}
+  - {id: HS_NVME,  part: J_M2M, on_card: true, desc: "NVMe SSD controller", x: 30.0, y: 62.0, size_x: 25, size_y: 22, top_z_from_pcb_top: 6.5, w_typ: 3.0, w_max: 8.0, interface: "lid pedestal #2 + 1.5 mm gap pad"}
+  - {id: HS_WWAN,  part: J_M2B, on_card: true, desc: "5G module", x: 35.0, y: 94.0, size_x: 30, size_y: 30, top_z_from_pcb_top: 6.0, w_typ: 2.5, w_max: 7.0, interface: "lid pedestal #3 + 2.0 mm gap pad"}
+  - {id: HS_VDDSOM, part: U_BB1, on_card: false, desc: "LM5176 VDD_SOM buck-boost + FETs + inductor", x: 75.0, y: 42.0, size_x: 20, size_y: 15, w_typ: 2.0, w_max: 4.5, interface: "via field to bottom; gap pad to tray floor pad area"}
+  - {id: HS_DES,   part: U_DES, on_card: false, desc: "MAX96712 (FULL)", x: 163.0, y: 128.0, size_x: 8, size_y: 8, w_typ: 1.2, w_max: 2.0, interface: "thermal vias; gap pad to lid"}
+  - {id: HS_ETH1,  part: U_ETH1, on_card: false, desc: "i226-IT", x: 112.0, y: 122.0, size_x: 7, size_y: 7, w_typ: 0.7, w_max: 1.2}
+power:
+  module_power_max: {orin_nx_16gb: 40.0, orin_nx_8gb: 40.0, orin_nano_8gb: 25.0, orin_nano_4gb: 25.0}   # W, MAXN_SUPER / Super modes ⚠ verify in DS-10712 / DS-11105 (ISS-038)
+  internal_dissipation_max: 74.5    # W inside the box at full load (EE §6.2): module 40 + NVMe 8 + 5G 7 + Wi-Fi 3.5 + misc 6 + converter losses 10
+  enclosure_conductance_min: 2.2    # W/K, fanless, conservative end of the ME §8 estimate
+  lid_temp_max: 70.0                # °C at the lid outer face (TTP ≈ lid + 10 K)
+keepouts:
+  # Isolation: each domain is a field-side copper island; barriers are copper-free on every layer (ISS-010, ISS-064).
+  - {name: "Isolated CAN1 domain",  side: both, shape: rect, x1: 66.0,  y1: 0.0, x2: 77.0,  y2: 20.0, net_class: GND_ISO1}
+  - {name: "Isolated CAN2 domain",  side: both, shape: rect, x1: 79.5,  y1: 0.0, x2: 90.5,  y2: 20.0, net_class: GND_ISO2}
+  - {name: "Isolated SER1 domain",  side: both, shape: rect, x1: 93.0,  y1: 0.0, x2: 110.0, y2: 20.0, net_class: GND_ISO3}
+  - {name: "Safety relay contact zone (SAFE_OUT up to 30 V DC / 5 A)", side: both, shape: rect, x1: 25.0, y1: 0.0, x2: 43.0, y2: 34.0, min_distance_to_logic: 3.0}
+  - {name: "Module overhang zone", side: top, shape: rect, x1: 95.2, y1: 72.0, x2: 164.8, y2: 117.0, height_max: "per P3767 drawing (component height under module) ⚠ ≈ 2.0", note: "only parts within the DG under-module height limit; SO1/SO2 excepted"}
+  - {name: "GNSS RF keep-out (no high-speed routing on top 2 layers)", side: top, shape: rect, x1: 172.0, y1: 76.0, x2: 200.0, y2: 100.0}
+  - {name: "IMU quiet zone (no vias/slots/inductors)", side: both, shape: rect, x1: 124.0, y1: 38.0, x2: 136.0, y2: 50.0}
+  - {name: "Lid label strip (light pipes; no fins over it)", side: top, shape: rect, x1: 12.0, y1: 37.0, x2: 64.0, y2: 50.0, height_max: 16.0}
+isolation_barriers:
+  # Copper-free lines checked by tools/check_creepage.py on every layer: min_creepage between the two named regions.
+  - {between: [GND_ISO1, LOGIC],    min_creepage: 2.0, line: "y = 20.0 .. 22.0 over x 66.0-77.0 and x = 64.0 .. 66.0 / 77.0 .. 79.5"}
+  - {between: [GND_ISO2, LOGIC],    min_creepage: 2.0, line: "y = 20.0 .. 22.0 over x 79.5-90.5"}
+  - {between: [GND_ISO3, LOGIC],    min_creepage: 2.0, line: "y = 20.0 .. 22.0 over x 93.0-110.0 and x = 110.0 .. 112.0"}
+  - {between: [GND_ISO1, GND_ISO2], min_creepage: 2.0, gap: 2.5, line: "x = 77.0 .. 79.5"}
+  - {between: [GND_ISO2, GND_ISO3], min_creepage: 2.0, gap: 2.5, line: "x = 90.5 .. 93.0"}

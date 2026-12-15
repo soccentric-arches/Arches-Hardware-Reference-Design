@@ -1,0 +1,116 @@
+(footprint "Q_DISG"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "333acfbd-638b-4c1d-a4bd-e35e49bba0a5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Q_DISG"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f984d329-a4e4-4f40-bc8d-5a6cb7daabb5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "85fa876a-52e4-49cf-b558-0205fd16d4d2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c6858241-e943-43c0-bff6-7703b5cd20a8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.45 -1.2)
+		(end 1.45 1.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e002762d-c957-4b47-b2e4-5afc47faabd4")
+	)
+	(fp_rect
+		(start -1.7 -1.45)
+		(end 1.7 1.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "54fff617-e3ec-4d0d-bfda-528e516e7eb9")
+	)
+	(fp_rect
+		(start -1.45 -1.2)
+		(end 1.45 1.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b964c9e8-a171-434b-b655-deb6ea732a7c")
+	)
+	(pad "1" smd rect
+		(at -0.425 -0.7)
+		(size 0.3825 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "26cbe9ae-0e37-4d5e-b98c-edb2921918bb")
+	)
+	(pad "2" smd rect
+		(at 0.425 -0.7)
+		(size 0.3825 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "7171aeb1-ae70-4eb1-8cc2-897287f6ee7b")
+	)
+	(pad "3" smd rect
+		(at 0 0.7)
+		(size 0.3825 0.63)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "10a0a39c-66d2-4ad0-ba92-01faf29c3b75")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Arches.3dshapes/Q_DISG.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

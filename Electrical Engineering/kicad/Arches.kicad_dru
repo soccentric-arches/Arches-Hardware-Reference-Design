@@ -1,0 +1,9 @@
+(version 1)
+# Arches rev-A custom design rules. Isolation barrier clearances are enforced
+# both by the router guard islands and by check_creepage.py against the YAML.
+(rule "barrier_iso_can"
+  (constraint clearance (min 2.0mm))
+  (condition "A.NetClass == 'ISO_CAN' && B.NetClass != 'ISO_CAN' && B.NetName != 'unconnected-*'"))
+(rule "barrier_iso_ser"
+  (constraint clearance (min 2.0mm))
+  (condition "A.NetClass == 'ISO_SER' && B.NetClass != 'ISO_SER' && B.NetName != 'unconnected-*'"))

@@ -1,0 +1,116 @@
+(footprint "U_POCP"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "2c97a6a2-2d6f-41b1-ac90-94f34cf388fc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "U_POCP"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "eebbdc3d-b8e3-4803-a3ae-35f1d89a3ef9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "165d7676-8fcc-4752-8cc8-87de660f2bfe")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a3060ca-52e3-405b-96cc-d3f3324fb6f2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2 -2)
+		(end 2 2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "5b9ec9e6-8977-4a39-af99-2409578a1620")
+	)
+	(fp_rect
+		(start -2.25 -2.25)
+		(end 2.25 2.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e4ee117d-7c40-4eac-be11-6512ffd747ae")
+	)
+	(fp_rect
+		(start -2 -2)
+		(end 2 2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4d2c08dc-ffb0-4149-acca-790ad12af300")
+	)
+	(pad "2" smd rect
+		(at -0.349999 -1.5)
+		(size 0.315 0.3375)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "eefa931a-daca-4a24-9364-4b9af37b2bda")
+	)
+	(pad "8" smd rect
+		(at 1.049999 -0.75)
+		(size 0.315 0.3375)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "5d527f93-5593-4864-b1c9-ca20cdeb8cd2")
+	)
+	(pad "9" smd rect
+		(at -1.049999 0)
+		(size 0.315 0.3375)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "0eebc63b-d00e-49d3-b7af-96d47c5302eb")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Arches.3dshapes/U_POCP.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

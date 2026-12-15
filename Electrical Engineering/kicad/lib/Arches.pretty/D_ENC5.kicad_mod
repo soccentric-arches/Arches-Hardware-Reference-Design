@@ -1,0 +1,116 @@
+(footprint "D_ENC5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "739b0a51-e965-4c10-8166-edb1a501ca90")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "D_ENC5"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3ec5c8da-fcd7-4ded-ba63-df3a392c730e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d76c6aab-87e8-4055-9448-8eba756f6d47")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7df8671f-9c3f-49e7-aa8b-679698dc7841")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.5 -0.7)
+		(end 1.5 0.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "130df34a-883c-4b3f-b54d-3100ca09d930")
+	)
+	(fp_rect
+		(start -1.75 -0.95)
+		(end 1.75 0.95)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "764a4044-2928-45d0-8b63-53d0c3a96684")
+	)
+	(fp_rect
+		(start -1.5 -0.7)
+		(end 1.5 0.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "233a28f3-6783-44f2-abce-ae3b3e6126d2")
+	)
+	(pad "1" smd rect
+		(at -0.45 -0.199999)
+		(size 0.405 0.179999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ed7a6dc8-6a46-41e8-8b69-c2ad873689a9")
+	)
+	(pad "2" smd rect
+		(at 0.45 -0.199999)
+		(size 0.405 0.179999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "79ae53c3-ab13-4ce2-9067-d6c859c53742")
+	)
+	(pad "3" smd rect
+		(at 0 0.199999)
+		(size 0.405 0.179999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "4ff1b013-477e-4ec1-99df-abf1298c083e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Arches.3dshapes/D_ENC5.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

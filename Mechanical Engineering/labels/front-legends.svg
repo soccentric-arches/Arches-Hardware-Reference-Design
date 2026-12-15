@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120mm" height="62mm" viewBox="0 0 120 62">
+<rect width="120" height="62" fill="white" stroke="black" stroke-width="0.2"/>
+<text x="3" y="5" font-family="sans-serif" font-size="2.2" font-weight="bold">Arches rev-A front panel legend</text>
+<text x="3" y="10.0" font-family="sans-serif" font-size="1.5">9-36 V DC IN (J_PWR)</text>
+<text x="3" y="14.5" font-family="sans-serif" font-size="1.5">E-STOP</text>
+<text x="3" y="19.0" font-family="sans-serif" font-size="1.5">OUT1-4 / DI1-4</text>
+<text x="3" y="23.5" font-family="sans-serif" font-size="1.5">CAN1 CAN2</text>
+<text x="3" y="28.0" font-family="sans-serif" font-size="1.5">RS-485 / RS-232</text>
+<text x="3" y="32.5" font-family="sans-serif" font-size="1.5">RS-232</text>
+<text x="3" y="37.0" font-family="sans-serif" font-size="1.5">PWM 1-8</text>
+<text x="3" y="41.5" font-family="sans-serif" font-size="1.5">ENC1 ENC2 ENC3 ENC4</text>
+</svg>

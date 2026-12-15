@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120mm" height="32mm" viewBox="0 0 120 32">
+<rect width="120" height="32" fill="white" stroke="black" stroke-width="0.2"/>
+<text x="3" y="5" font-family="sans-serif" font-size="2.2" font-weight="bold">Arches rev-A lid light-pipe legend</text>
+<text x="3" y="10.0" font-family="sans-serif" font-size="1.5">PWR SYS OS HW MCU E-STOP</text>
+<text x="3" y="14.5" font-family="sans-serif" font-size="1.5">CAN1 CAN2</text>
+<text x="3" y="19.0" font-family="sans-serif" font-size="1.5">OUT1 OUT2 OUT3 OUT4</text>
+</svg>

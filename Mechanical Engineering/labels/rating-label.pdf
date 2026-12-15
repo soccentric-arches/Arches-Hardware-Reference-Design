@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 1191] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 463 >>
+stream
+BT /F1 10 Tf 36 800 Td
+(Arches rev-A rating label \(UL 969\)) Tj
+0 -13 Td
+(Arches rev-A) Tj
+0 -13 Td
+(Supply: 9-36 V DC, 105 W max) Tj
+0 -13 Td
+(DC only. 48 V not supported.) Tj
+0 -13 Td
+(IP40 \(ports mated or dust-capped\)) Tj
+0 -13 Td
+(0..+50 C fanless 15 W; 25 W to +40 C; MAXN_SUPER to +35 C; fan kit to +50 C) Tj
+0 -13 Td
+(Model / Serial QR) Tj
+0 -13 Td
+(Manufacturer: SoCcentric  <<CONTACT>>) Tj
+0 -13 Td
+(Compliance: CE, UKCA, FCC SDoC, WEEE, RoHS 3) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000242 00000 n 
+0000000756 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+826
+%%EOF

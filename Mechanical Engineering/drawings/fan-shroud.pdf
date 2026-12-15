@@ -1,0 +1,41 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 1191] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 321 >>
+stream
+BT /F1 9 Tf 30 810 Td
+(Arches rev-A enclosure - fan-shroud) Tj
+0 -12 Td
+(FanShroud \(option\) - PA12 FR MJF or PC/ABS V-0) Tj
+0 -12 Td
+(Clip-on shroud over 2x 40 mm 5 V fans, fits fin rows without tools) Tj
+0 -12 Td
+(Optional accessory for MAXN_SUPER above +35 C ambient) Tj
+0 -12 Td
+(General tolerance ISO 2768-mK) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000242 00000 n 
+0000000614 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+684
+%%EOF

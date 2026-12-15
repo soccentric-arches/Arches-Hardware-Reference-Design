@@ -1,0 +1,23 @@
+part,qty,material_or_mpn,finish,model_label
+tray,1,6061-T6 CNC,"Type II anodise black, bond faces masked",Tray
+lid,1,6061-T6 CNC (6063-T5 extrusion option),"Type II anodise black, thermal faces masked",Lid
+pwr-plunger,1,POM-C machined,"natural, O-ring groove",PwrPlunger
+cam-slot-cover,1,6061-T6 1.5 mm + closed-cell EPDM,black anodise,CamSlotCover
+fan-shroud,1,PA12 FR MJF (fan kit option),black,FanShroud
+ptm7950,1,Honeywell PTM7950 0.25 mm,phase-change,Purchased
+gap-pad-nvme,1,Bergquist TGP 3000 1.5 mm,thermal,Purchased
+gap-pad-wwan,1,Bergquist TGP 3000 2.0 mm,thermal,Purchased
+light-pipe-3mm,6,Bivar flanged light pipe 3 mm x 31.3 mm,clear + O-ring,Purchased
+light-pipe-2mm,6,Bivar flanged light pipe 2 mm x 31.3 mm,clear + O-ring,Purchased
+sma-bulkhead,5,SMA-F D-cut bulkhead + MHF4 150 mm pigtail,stainless,Purchased
+rpsma-bulkhead,2,RP-SMA-F D-cut bulkhead + MHF4 pigtail,stainless,Purchased
+lid-screw,14,M3 x 8 ISO 14581 A2 + Loctite 243,stainless,Purchased
+pcb-screw,5,M3 x 8 ISO 14580 A2 + serrated washer,stainless,Purchased
+module-screw,2,M2.5 x 3.7 pad head,stainless,Purchased
+o-ring-set,8,EPDM bulkhead O-rings,black,Purchased
+window-gasket-set,1,Poron 4701-30 1.0 mm die-cut,black,Purchased
+fan-ext-connector,1,M8 A-coded 4-pin panel connector + cap,nickel,Purchased
+dust-cap-set,1,USB-C/USB-A/DP/RJ45/M12/GH/Micro-Fit/FAKRA caps,black,Purchased
+rst-boot,1,Silicone pinhole membrane boot,black,Purchased
+rating-label,2,Brady B-423 / 3M 7871 UL 969,polyester,Purchased
+fan-40mm,2,Sunon MF40100V2-1000U-A99 (fan kit option),black,Purchased

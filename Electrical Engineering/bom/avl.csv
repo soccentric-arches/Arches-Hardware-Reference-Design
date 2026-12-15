@@ -1,0 +1,150 @@
+MPN,Manufacturer,Alt MPN,Description
+3034,Keystone,,CR2032 RTC cell holder on top side
+EEH-ZA1J101P,Panasonic,,VIN_PROT 100 uF 63 V hybrid polymer
+GRM32ER72A475KA35,Murata,,VIN_PROT 4.7 uF 100 V X7S
+GRM155R71E104KE14D,Murata,,100nF 25V decoupling
+GRM188R71C105KA12D,Murata,,1uF 16V decoupling
+GRM32ER71E476KA12L,Murata,,47uF 25V decoupling
+GRM31CR61C226KE15L,Murata,,22uF 16V decoupling
+GRM155R71C104KA88D,Murata,,47uF 16V decoupling
+GRM31BR73D103KW01,Murata,,FE/GND 10 nF 2 kV coupling
+GRM188R61C225KE15D,Murata,,2.2uF 16V decoupling
+5.0SMDJ36CA,Littelfuse,,"Bidirectional 100 V-class input TVS, VR 36 V"
+BZT52C5V1,Diodes Inc,,IGN clamp 5.1 V
+BAT54,Nexperia,,RTC battery OR diode
+1N4148W,Diodes Inc,,K1 coil flyback
+SMBJ36CA,Littelfuse,,OUT_VIN TVS
+SM712.TCT,Semtech,,ENC1 A differential line TVS
+0456015.ER,Littelfuse,,Input fuse 15 A Nano2
+0456008.ER,Littelfuse,,OUT_VIN fuse 8 A
+0ZCG0010FF2C,Littelfuse,,J_SMB 100 mA PTC
+9774065360R,Wurth Elektronik,,M3 plated mounting hole on FE
+0039301060,Molex,,"Main power 9-36 V DC Mini-Fit Jr 2x3 R/A, mate 0039012060"
+2309413-1,TE Connectivity,,260-pin SO-DIMM socket for Jetson Orin NX/Nano P3767
+2199230-4,TE Connectivity,,M.2 M-key 2280 NVMe socket on PCIe0 x4
+2199230-6,TE Connectivity,,M.2 E-key 2230 Wi-Fi 6/BT socket on PCIe1 x1
+2199230-3,TE Connectivity,,"M.2 B-key 3052 WWAN 5G socket, USB3 + USB2 + SIM"
+104224-0820,Molex,,nano-SIM push-push holder
+1436725,Phoenix Contact,,"M12 X-coded 8-pin female PCB R/A, 2.5GbE LiDAR port"
+7499111121A,Wurth Elektronik,,1000BASE-T RJ45 magjack with LEDs
+GSB4211311WEU,Amphenol,,"2x stacked USB-A 3.2, top direct 10 Gbps, bottom hub 5 Gbps"
+USB4105-GF-A,GCT,,"Service USB-C 2.0, cable-powered FT4232H"
+USB4125-GF-A,GCT,,Internal vertical USB-C directly on Orin USB0 recovery/flash
+FH12-22S-0.5SH(55),Hirose,,22-pin FPC CSI2 = manifest cam0
+59S2AX-400A5-Z,Rosenberger,,GMSL2 camera 1 + PoC 12 V FAKRA Z (FULL)
+0430450812,Molex,,E-stop / safety connector Micro-Fit 2x4 R/A
+0430451212,Molex,,Load outputs + bumper inputs Micro-Fit 2x6 R/A
+SM10B-GHS-TB(LF)(SN),JST,,8 PWM outputs TIM1/TIM8 JST-GH 10
+SM08B-GHS-TB(LF)(SN),JST,,Differential encoder 1 JST-GH 8
+SM04B-GHS-TB(LF)(SN),JST,,CAN FD DroneCAN/Pixhawk JST-GH 4
+0430450412,Molex,,Isolated CAN 2.0B channel 1 Micro-Fit 2x2
+0430450612,Molex,,Isolated RS-485 (half duplex) / RS-232 JST-GH/Micro-Fit 2x3
+SM06B-GHS-TB(LF)(SN),JST,,RS-232 Orin UART0 Pixhawk TELEM JST-GH 6
+SM05B-GHS-TB(LF)(SN),JST,,Battery SMBus JST-GH 5
+FTSH-105-01-L-DV-K,Samtec,,STM32 10-pin 1.27 mm Cortex debug header (DNP on STD)
+TC2030-CTX-NL,Tag-Connect,,STM32 Tag-Connect TC2030 production programming footprint
+TSW-120-07-G-D,Samtec,,"40-pin 2x20 service-only expansion header (internal, lid off)"
+47053-1000,Molex,,4-pin fan header wired to FAN_EXT
+DP1RD20JQ1R400,Amphenol,,"DisplayPort 1.4a/1.2 connector, DP only (no passive DP++)"
+SM03B-SRSS-TB,JST,,Orin debug UART2 3-pin JST-SH (DNP on STD)
+SFS2-L-DC5V,Panasonic,,"Force-guided safety relay channel A, 2a2b"
+TQ2-5V,Panasonic,,"Reset relay 2 Form A, coil through K1/K2 NC contacts"
+WE-CMBNC-15A,Wurth Elektronik,,"Input common-mode choke >= 15 A, >= 1 kOhm @ 10 MHz"
+XAL1010-472MEB,Coilcraft,,VDD_SOM 4.7 uH >= 15 A sat inductor
+XFL4020-103MEB,Coilcraft,,10uH power inductor
+XAL1010-222MEB,Coilcraft,,2.2uH power inductor
+XAL1010-152MEB,Coilcraft,,1.5uH power inductor
+XAL5030-102MEB,Coilcraft,,1uH power inductor
+XAL1010-103MEB,Coilcraft,,10uH power inductor
+LQH55DN470M03L,Murata,,47uH power inductor
+150060RS75000,Wurth Elektronik,,"E-stop chain open LED, red 0603"
+150060YS75000,Wurth Elektronik,,"OUT1 on LED, amber 0603"
+150060VS75000,Wurth Elektronik,,"CAN1 activity LED, green 0603"
+BSC035N10NS5,Infineon,,100 V reverse FET Q1
+BSC0921NDI,Infineon,,VDD_SOM buck-boost FET
+2N7002BK,Nexperia,,VDD_SOM MODULE_ID set-point switch
+PMV16XN,Nexperia,,+3V3_SYS discharge FET
+PMV45EN2,Nexperia,,K1 coil low-side FET
+DMN26D0UFB4,Diodes Inc,,Fan PWM DG Fig 12-7 FET shifter
+MMBT3904,Nexperia,,Orin status LED driver
+WSL2512R0051FEA,Vishay,,LM5069 5 mOhm current sense shunt
+WSL2512R0020FEA,Vishay,,INA226 2 mOhm current sense shunt
+RC0402FR-07100KL,Yageo,,"+3V3_AON FB top,+3V3_SYS FB top,+3V7_WWAN FB top,+5V_SYS FB top,100k 1% resistor,IGN 9-36 V divider top,MODULE_ID pull-up to +3V3_AON per DG Table 6-1"
+RC0402FR-0710KL,Yageo,,"10k 1% resistor,IGN divider bottom,MODULE_ID sense series resistor,SLEEP/WAKE# pull-up to +1V8_CAR per DG Fig 6-7,VDD_SOM feedback bottom 10.0 k 1% (Nano 5.0 V)"
+RC0402FR-071KL,Yageo,,"1k 1% resistor,IGN series limiter"
+RC0402FR-0712K1L,Yageo,,12.1k 1% resistor
+RC0402FR-0752K3L,Yageo,,VDD_SOM feedback top 52.3 k 1%
+RC0402FR-076K04L,Yageo,,VDD_SOM NX 12 V switched feedback 6.04 k 1%
+RC0402FR-072K49L,Yageo,,2.49k 1% resistor
+RC0402FR-0743K2L,Yageo,,"+3V3_AON FB bottom,+3V3_SYS FB bottom"
+RC0402FR-0724K9L,Yageo,,"+5V_SYS FB bottom,24.9k 1% resistor"
+RC0402FR-0747KL,Yageo,,47k 1% resistor
+RC0402FR-0719K3L,Yageo,,+3V7_WWAN FB bottom
+RC0402FR-07140KL,Yageo,,+12V_POC FB top
+RC2512JK-070RL,Yageo,,+3V3_SYS discharge 6.8 Ohm 2512
+CRHV1206AF1M00FKET,Vishay,,FE/GND bleed 1 MOhm 2 kV
+RC0402FR-0722KL,Yageo,,22k 1% resistor
+RC0402FR-07330L,Yageo,,330 1% resistor
+B3F-1000,Omron,,Internal force-recovery tactile switch
+TDA04H0SB1,C&K,,"4-pos DIP: CAN1/CAN2/SER1 termination, PWM 5 V select"
+B3F-3152,Omron,,Reset pushbutton side-actuated
+749013011A,Wurth Elektronik,,2.5GbE Ethernet magnetics
+TestPoint,SoCcentric,,Test point VIN_RAW
+LTC4368IDD-1,Analog Devices,,"100 V reverse-polarity/OV/UV protection controller, OV 38 V UV 8 V"
+LM5069MM-2/NOPB,Texas Instruments,,"80 V hot-swap/inrush controller, ILIM 14 A"
+INA226AIDGSR,Texas Instruments,,"Input power monitor, I2C2 0x40, ALERT at 100 W"
+LM5176PWPR,Texas Instruments,,4-switch buck-boost VDD_SOM 5 V/12 V controller 55 V
+TLV3011AIDBVR,Texas Instruments,,Nano over-voltage guard comparator
+LMR36006FSCQRNXRQ1,Texas Instruments,,+3V3_AON 0.6 A always-on 60 V buck
+LM61495RPHR,Texas Instruments,,+5V_SYS 10 A 42 V synchronous buck
+TPS563300,Texas Instruments,,+3V7_WWAN 3 A buck from +5V_SYS
+TLV75518PDBVR,Texas Instruments,,+1V8_CAR module-side level-shift reference LDO
+SN74LVC1G08DBVR,Texas Instruments,,3V3_EN AND SOM_PWR_GOOD hardware gate
+SN74AUP1G07DCKR,Texas Instruments,,USB0 VBUS detect buffer powered from +1V8_CAR
+SN74AXC4T774RSVR,Texas Instruments,,"SOM shutdown/reset/CS1 level shifter, OE = SOM_PWR_GOOD"
+MFF2-SIM,STMicroelectronics,,eSIM MFF2 (FULL variant)
+TPS2553DBVR,Texas Instruments,,SIM supply current-limited switch
+I226-IT,Intel,,2.5GbE controller on PCIe2 x1
+W25Q16JVSSIQ,Winbond,,i226 NVM SPI flash 16 Mbit
+RClamp0524P,Semtech,,RJ45 Ethernet ESD array
+USB5744-I/2G,Microchip,,"USB 3.2 Gen2 4-port hub, 5 Gbps"
+USB2513BI/M2,Microchip,,USB 2.0 3-port hub for MCP2221A/STM32 DFU/GNSS
+FT4232HQ-REEL,FTDI,,"Quad USB-UART/MPSSE, cable-powered from J_SVC"
+TLV75533P,Texas Instruments,,+3V3_SVC from service cable VBUS
+93LC56B-I/SN,Microchip,,FT4232H configuration EEPROM
+TPD2E2U06DCKR,Texas Instruments,,Service USB-C ESD
+TXU0304DRYR,Texas Instruments,,FT ch B/C/D to STM32 Ioff buffer
+TXU0101DCKR,Texas Instruments,,STM32 USART1 TX to FT ch C buffer
+TXS0102DCUR,Texas Instruments,,SWDIO/SWCLK bidirectional isolator FT4232H ch B <-> STM32
+MCP2221A-I/ML,Microchip,,USB CDC-ACM /dev/ttyACM0 + GPIO for STM32 link
+TPD4E05U06DQAR,Texas Instruments,,USB-A data ESD
+TCA9543APWR,Texas Instruments,,CAM_I2C 0x70 mux to cam0/cam1
+MAX96712GTB/V+,Analog Devices,,Quad GMSL2 to 4-lane MIPI CSI-2 deserializer
+MAX20087ATPA/VY+,Analog Devices,,Quad camera PoC protector 600 mA/ch
+TLV75510PDBVR,Texas Instruments,,MAX96712 +1V0 LDO
+TPS3430WDRCR,Texas Instruments,,"External window watchdog, WDO gates safety relays"
+BTF3050TE,Infineon,,Low-side smart switch OUT1 3 A
+ISO1212DBQR,Texas Instruments,,Dual isolated 24 V digital input DI1/DI2
+SN74LVC8T245PWR,Texas Instruments,,"PWM output level shifter/buffer, 3.3 V or 5 V selectable"
+AM26LV32EIDR,Texas Instruments,,Quad differential line receiver 1 (encoder A/B/Z)
+TCAN1044AVDRBRQ1,Texas Instruments,,Non-isolated CAN FD transceiver (Orin MTTCAN)
+TLP3407SRH,Toshiba,,CAN0 termination photo-relay
+ISOW1044DFMR,Texas Instruments,,Isolated CAN 2.0B transceiver + isoPower channel 1
+PESD2CAN-UX,Nexperia,,CAN1 field ESD
+ADuM5401CRWZ,Analog Devices,,3 forward/1 reverse isolator + isoPower for SER1 field side
+ADuM1201CRZ,Analog Devices,,1 forward/1 reverse isolator for SER1 terminal/mode
+THVD1450DR,Texas Instruments,,RS-485 half-duplex transceiver on field side
+TRS3221EIPWR,Texas Instruments,,RS-232 transceiver on isolated SER1 field side
+TS3A44159PWR,Texas Instruments,,Field-side mode mux RS-485 vs RS-232 on J_SER1 pins 1-4
+STM32F767ZIT6,STMicroelectronics,,STM32F767ZIT6 LQFP-144 real-time co-processor and embedded controller
+BMI088,Bosch Sensortec,,6-axis IMU accel+gyro on STM32 SPI2
+ZED-F9P-04B,u-blox,,"GNSS RTK module, USB + PPS to Orin/STM32"
+TPS22918DBVR,Texas Instruments,,GNSS active-antenna 3.3 V bias switch
+TMP1075DGKR,Texas Instruments,,Board temp VDD_SOM stage 0x48
+TCA6416ARTWR,Texas Instruments,,"I2C GPIO expander 0x20 on I2C0, Linux gpiochip2"
+SMTSO-M2.5-6.57,PEM,,M2.5 hex SMT standoff 4.5 A/F x 6.57 mm
+ABM8-25.000MHZ-B2-T,Abracon,,i226 25 MHz crystal
+ABM8-24.000MHZ-B2-T,Abracon,,USB2513B 24 MHz crystal
+ABM8-12.000MHZ-B2-T,Abracon,,FT4232H 12 MHz crystal
+ABM8-8.000MHZ-B2-T,Abracon,,STM32F767 HSE 8.000 MHz crystal
+ABS07-32.768KHZ-T,Abracon,,STM32F767 LSE 32.768 kHz crystal

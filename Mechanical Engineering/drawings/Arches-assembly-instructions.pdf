@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 1191] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1043 >>
+stream
+BT /F1 9 Tf 30 810 Td
+(Arches rev-A enclosure assembly instructions) Tj
+0 -12 Td
+(1. Fit 7 antenna bulkheads, FAN_EXT connector, RST membrane boot and PwrPlunger into tray.) Tj
+0 -12 Td
+(2. Seat 12 light pipes and O-rings into lid light-pipe holes.) Tj
+0 -12 Td
+(3. OUTSIDE the tray: insert Jetson module at 25-35 deg into SO-DIMM, arc down, 2x M2.5x3.7 into SO1/SO2.) Tj
+0 -12 Td
+(4. Fit NVMe M.2 2280, E-key Wi-Fi, B-key 5G and SIM into PCB sockets/cages.) Tj
+0 -12 Td
+(5. Apply PTM7950 to TTP, 1.5 mm pad to NVMe, 2.0 mm pad to 5G, pad to MAX96712.) Tj
+0 -12 Td
+(6. Lower PCB with module into tray; 5x M3x8 FE screws at 0.6 N m with serrated washers.) Tj
+0 -12 Td
+(7. Attach antenna pigtails to M.2/GNSS, FAN_EXT lead to J_FAN, CSI FFCs through slot + cover.) Tj
+0 -12 Td
+(8. Place lid on tray; 14x M3x8 ISO 14581 screws at 0.9 N m cross pattern with Loctite 243.) Tj
+0 -12 Td
+(9. Fit dust caps, legends and rating labels; verify torque witness marks.) Tj
+0 -12 Td
+(General tolerance ISO 2768-mK; anodise 10-15 um; bond faces masked.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000242 00000 n 
+0000001337 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1407
+%%EOF
