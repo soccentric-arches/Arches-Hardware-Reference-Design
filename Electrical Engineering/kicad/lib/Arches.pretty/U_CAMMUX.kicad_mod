@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "bf7aa5fc-a325-4e5b-953d-23682cff97cc")
+		(uuid "c011101d-13ca-419b-89e8-46468b65e961")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "U_CAMMUX"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "540c6ad3-4e18-46bf-9b1c-d86e3a3540e1")
+		(uuid "d2a0b721-2454-4c6b-b594-3b45e6fe2dda")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cb37114b-2b24-460a-9630-6d456132a722")
+		(uuid "ae24acdd-9b6b-4982-8bc0-c136bab3c03a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0b360a26-54fc-4a09-a150-a2f03a4121cd")
+		(uuid "3c3cd90d-804a-45ee-b8d8-dc4260a94100")
 		(effects
 			(font
 				(size 1.27 1.27)

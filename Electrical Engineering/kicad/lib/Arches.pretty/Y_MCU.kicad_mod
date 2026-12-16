@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "285f46a2-6098-4fbb-a3e5-81f62be94eb9")
+		(uuid "c566e508-86c0-4992-948f-757221dd11f1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "Y_MCU"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "a1d7420d-ce1b-41ab-97c6-bd59cda77ce4")
+		(uuid "cb1c99c5-f197-40d7-9f68-e7cfcc2216f8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c9447d6c-3175-4125-aebe-0f807f935f46")
+		(uuid "35635130-feba-49f9-b147-76bd96455616")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "06e47eb6-2051-46f0-9071-a4f8d4a6e219")
+		(uuid "939ef39d-22fa-4e4e-9d74-f306baad8ea2")
 		(effects
 			(font
 				(size 1.27 1.27)

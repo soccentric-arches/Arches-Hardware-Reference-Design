@@ -85,6 +85,7 @@ RC2512JK-070RL,Yageo,,+3V3_SYS discharge 6.8 Ohm 2512
 CRHV1206AF1M00FKET,Vishay,,FE/GND bleed 1 MOhm 2 kV
 RC0402FR-0722KL,Yageo,,22k 1% resistor
 RC0402FR-07330L,Yageo,,330 1% resistor
+RC0402FR-075K1L,Yageo,,5.1k 1% resistor
 B3F-1000,Omron,,Internal force-recovery tactile switch
 TDA04H0SB1,C&K,,"4-pos DIP: CAN1/CAN2/SER1 termination, PWM 5 V select"
 B3F-3152,Omron,,Reset pushbutton side-actuated

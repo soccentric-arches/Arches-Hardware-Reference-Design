@@ -4,7 +4,7 @@ C1 C2 C3 C4,100uF,Capacitor_SMD:CP_Elec_8x10,EEH-ZA1J101P,Panasonic,,VIN_PROT 10
 C145 C146,2.2uF,Capacitor_SMD:C_0603_1608Metric,GRM188R61C225KE15D,Murata,,2.2uF 16V decoupling,2
 C15,100nF,Capacitor_SMD:C_0603_1608Metric,GRM155R71E104KE14D,Murata,,100nF 25V decoupling,1
 C152,100nF,Capacitor_SMD:C_0603_1608Metric,GRM155R71C104KA88D,Murata,,100nF 16V decoupling,1
-C16 C151,1uF,Capacitor_SMD:C_0603_1608Metric,GRM188R71C105KA12D,Murata,,1uF 16V decoupling,2
+C16 C21 C31 C51 C151 C165,1uF,Capacitor_SMD:C_0603_1608Metric,GRM188R71C105KA12D,Murata,,1uF 16V decoupling,6
 C22 C23 C24 C25,47uF,Capacitor_SMD:C_1206_3216Metric,GRM32ER71E476KA12L,Murata,,47uF 25V decoupling,4
 C32 C52 C61,22uF,Capacitor_SMD:C_1206_3216Metric,GRM31CR61C226KE15L,Murata,,22uF 16V decoupling,3
 C37 C38 C44 C45 C57,47uF,Capacitor_SMD:C_1206_3216Metric,GRM155R71C104KA88D,Murata,,47uF 16V decoupling,5
@@ -141,17 +141,18 @@ R20,2.49k,Resistor_SMD:R_0402_1005Metric,RC0402FR-072K49L,Yageo,,2.49k 1% resist
 R25,10m,Resistor_SMD:R_2512_6332Metric,WSL2512R0051FEA,Vishay,,10m 1% resistor,1
 R27 R32,43.2k,Resistor_SMD:R_0402_1005Metric,RC0402FR-0743K2L,Yageo,,"+3V3_AON FB bottom,+3V3_SYS FB bottom",2
 R29 R35 R142,24.9k,Resistor_SMD:R_0402_1005Metric,RC0402FR-0724K9L,Yageo,,"+5V_SYS FB bottom,24.9k 1% resistor",3
-R3 R6 R8 R10 R11 R12 R13 R17 R24 R26 R28 R31 R34 R36 R40 R90 R141 R147,100k,Resistor_SMD:R_0402_1005Metric,RC0402FR-07100KL,Yageo,,"+3V3_AON FB top,+3V3_SYS FB top,+3V7_WWAN FB top,+5V_SYS FB top,100k 1% resistor,IGN 9-36 V divider top,MODULE_ID pull-up to +3V3_AON per DG Table 6-1",18
+R3 R6 R8 R10 R11 R12 R13 R17 R24 R26 R28 R31 R34 R36 R40 R84 R90 R133 R141 R147,100k,Resistor_SMD:R_0402_1005Metric,RC0402FR-07100KL,Yageo,,"+3V3_AON FB top,+3V3_SYS FB top,+3V7_WWAN FB top,+5V_SYS FB top,100k 1% resistor,IGN 9-36 V divider top,MODULE_ID pull-up to +3V3_AON per DG Table 6-1",20
 R30 R33,47k,Resistor_SMD:R_0402_1005Metric,RC0402FR-0747KL,Yageo,,47k 1% resistor,2
 R37,19.3k,Resistor_SMD:R_0402_1005Metric,RC0402FR-0719K3L,Yageo,,+3V7_WWAN FB bottom,1
 R38,140k,Resistor_SMD:R_0402_1005Metric,RC0402FR-07140KL,Yageo,,+12V_POC FB top,1
-R4 R7 R15 R18 R19 R21 R22 R23 R50 R51 R52 R53 R55 R169 R39,10k,Resistor_SMD:R_0402_1005Metric,RC0402FR-0710KL,Yageo,,"10k 1% resistor,IGN divider bottom,MODULE_ID sense series resistor,SLEEP/WAKE# pull-up to +1V8_CAR per DG Fig 6-7,VDD_SOM feedback bottom 10.0 k 1% (Nano 5.0 V)",15
+R4 R7 R15 R18 R19 R21 R22 R23 R50 R51 R52 R53 R55 R60 R64 R65 R66 R70 R163 R169 R183 R39,10k,Resistor_SMD:R_0402_1005Metric,RC0402FR-0710KL,Yageo,,"10k 1% resistor,IGN divider bottom,MODULE_ID sense series resistor,SLEEP/WAKE# pull-up to +1V8_CAR per DG Fig 6-7,VDD_SOM feedback bottom 10.0 k 1% (Nano 5.0 V)",22
 R41 R42,6.8,Resistor_SMD:R_2512_6332Metric,RC2512JK-070RL,Yageo,,+3V3_SYS discharge 6.8 Ohm 2512,2
 R43,22,Resistor_SMD:R_2512_6332Metric,RC2512JK-070RL,Yageo,,+1V8_CAR discharge 22 Ohm,1
 R44 R45 R46 R47 R48,1M,Resistor_SMD:R_0402_1005Metric,CRHV1206AF1M00FKET,Vishay,,FE/GND bleed 1 MOhm 2 kV,5
 R5 R49,1k,Resistor_SMD:R_0402_1005Metric,RC0402FR-071KL,Yageo,,"1k 1% resistor,IGN series limiter",2
 R54,22k,Resistor_SMD:R_0402_1005Metric,RC0402FR-0722KL,Yageo,,22k 1% resistor,1
 R62 R63,330,Resistor_SMD:R_0402_1005Metric,RC0402FR-07330L,Yageo,,330 1% resistor,2
+R68 R69 R74 R75,5.1k,Resistor_SMD:R_0402_1005Metric,RC0402FR-075K1L,Yageo,,5.1k 1% resistor,4
 R9,12.1k,Resistor_SMD:R_0402_1005Metric,RC0402FR-0712K1L,Yageo,,12.1k 1% resistor,1
 SW1,B3F-1000,Arches:SW_REC,B3F-1000,Omron,,Internal force-recovery tactile switch,1
 SW2,TDA04H0SB1,Arches:SW_CFG,TDA04H0SB1,C&K,,"4-pos DIP: CAN1/CAN2/SER1 termination, PWM 5 V select",1

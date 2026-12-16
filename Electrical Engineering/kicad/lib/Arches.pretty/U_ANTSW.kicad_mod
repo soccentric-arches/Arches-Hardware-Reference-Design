@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "302b73a3-a13f-4db1-9ae1-13101ce9a609")
+		(uuid "603fd8bc-f405-4dc9-bb1b-505e18a7a85d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "U_ANTSW"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "3a0fd149-60a0-4c03-ad0e-56a14d1b13f4")
+		(uuid "64444abd-7393-4a25-a188-88ac7a2efa6b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "47cd9e74-122c-463e-8afc-561168150965")
+		(uuid "847b98c7-13cf-4b83-b4c1-5593c06b5a79")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1468bcc1-adde-4c8d-a88b-67707f7f2e71")
+		(uuid "d2617d0a-e7c1-4d15-bef2-cff27e33af4c")
 		(effects
 			(font
 				(size 1.27 1.27)
