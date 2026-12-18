@@ -25,7 +25,7 @@ Revision: A
 | 8.2 | Power_SOM | LM5176 VDD_SOM 5 V/12 V set by MODULE_ID, discharge, sequencing (29 parts) |
 | 8.3 | Power_Rails | +5V_SYS, +3V3_SYS, +3V3_AON, +5V_SAFE, WWAN, PoC, +1V8_CAR (61 parts) |
 | 8.4 | SOM | Jetson Orin P3767 260-pin SO-DIMM, straps, RTC, FE bonding (34 parts) |
-| 8.5 | PCIe_Storage | M.2 M-key NVMe on PCIe0 x4 and AC coupling (1 parts) |
+| 8.5 | PCIe_Storage | M.2 M-key NVMe on PCIe0 x4 and AC coupling (1 part) |
 | 8.6 | Wireless | M.2 E-key Wi-Fi 6/BT, M.2 B-key 5G, nano-SIM and eSIM (7 parts) |
 | 8.7 | Ethernet | GbE magjack, Intel i226-IT 2.5GbE, M12 X-coded (13 parts) |
 | 8.8 | USB | USB5744/USB2513B hubs, FT4232H, MCP2221A, USB-C/A, VBUS switches (40 parts) |
