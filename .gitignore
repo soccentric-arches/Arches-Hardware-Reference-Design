@@ -4,3 +4,6 @@
 fp-info-cache
 ~*
 __pycache__/
+
+# Build outputs (make build)
+output/
