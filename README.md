@@ -51,4 +51,4 @@ Each folder's README has the detailed steps.
 
 ## License
 
-Copyright 2026 Soccentric. This source describes Open Hardware and is licensed under the CERN-OHL-P v2 (permissive). You may use, modify and distribute it, including commercially, provided the license text and notices are kept. See [LICENSE](LICENSE) for the full text.
+Copyright 2026 SOCCENTRIC. This source describes Open Hardware and is licensed under the CERN-OHL-P v2 (permissive). You may use, modify and distribute it, including commercially, provided the license text and notices are kept. See [LICENSE](LICENSE) for the full text.
